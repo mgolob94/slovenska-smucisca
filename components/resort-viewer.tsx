@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { pisteColor, pisteName, type Piste } from "@/lib/pistes";
@@ -9,7 +11,7 @@ import type { Resort } from "@/lib/resorts";
 type Props = { resort: Resort; options: Pick<Resort, "slug" | "name">[] };
 
 const LAYER_NAMES: [keyof Layers, string][] = [["satellite", "Satelit"], ["trees", "Drevesa"], ["pistes", "Proge"]];
-const control = "min-h-11 cursor-pointer rounded border border-[#8fa3b3] px-3 font-medium";
+const control = "min-h-11 cursor-pointer rounded border border-[#8fa3b3] px-3 font-semibold";
 
 export function ResortViewer({ resort, options }: Props) {
   const router = useRouter();
@@ -59,18 +61,29 @@ export function ResortViewer({ resort, options }: Props) {
   }, []);
 
   return (
-    <main>
-      <canvas key={attempt} ref={canvas} aria-label={`3D prikaz: ${resort.name}`} className="fixed inset-0 h-full w-full touch-none" />
+    <section aria-label={`3D zemljevid: ${resort.name}`} className="relative h-[calc(100dvh-64px)] min-h-[480px] overflow-hidden bg-sky">
+      <Image
+        src={`/images/${resort.slug}.jpg`}
+        alt={`3D prikaz smučišča ${resort.name} s progami, žičnicami in okoliškimi vrhovi`}
+        fill
+        preload
+        sizes="100vw"
+        className={`object-cover ${status === "ready" ? "invisible" : ""}`}
+      />
+      <canvas key={attempt} ref={canvas} aria-label={`3D prikaz: ${resort.name}`} className={`absolute inset-0 h-full w-full touch-none ${status === "ready" ? "" : "opacity-0"}`} />
       <div
         ref={labels}
         aria-hidden
-        className="pointer-events-none fixed inset-0 overflow-hidden text-sm font-semibold [text-shadow:0_0_3px_#fff,0_0_3px_#fff,0_0_5px_#fff] [&>span]:absolute [&>span]:left-0 [&>span]:top-0 [&>span]:whitespace-nowrap"
+        className="pointer-events-none absolute inset-0 overflow-hidden text-sm font-semibold [text-shadow:0_0_3px_#fff,0_0_3px_#fff,0_0_5px_#fff] [&>span]:absolute [&>span]:left-0 [&>span]:top-0 [&>span]:whitespace-nowrap"
       />
 
       <section
-        className={`fixed left-3 top-3 flex max-h-[44%] w-[min(320px,calc(100%-24px))] flex-col gap-2.5 rounded-md bg-white px-4 py-3 min-[621px]:flex min-[621px]:max-h-[calc(100%-76px)] ${ride ? "max-[620px]:hidden" : ""}`}
+        className={`absolute left-3 top-3 flex max-h-[58%] w-[min(320px,calc(100%-24px))] flex-col gap-2.5 rounded-md bg-white px-4 py-3 min-[621px]:flex min-[621px]:max-h-[calc(100%-56px)] ${ride ? "max-[620px]:hidden" : ""}`}
       >
-        <h1 className="font-display text-3xl leading-none">Slovenska smučišča</h1>
+        <div>
+          <Link href="/" className="text-sm underline">Slovenska smučišča</Link>
+          <h1 className="font-display text-2xl leading-none min-[621px]:text-3xl">Smučišče {resort.name}: 3D zemljevid</h1>
+        </div>
         <select
           id="resort"
           aria-label="Smučišče"
@@ -119,7 +132,7 @@ export function ResortViewer({ resort, options }: Props) {
       </section>
 
       {status !== "ready" && (
-        <div role="status" className="fixed left-1/2 top-1/2 flex -translate-x-1/2 -translate-y-1/2 items-center gap-3 rounded-md bg-white px-4 py-3 font-medium">
+        <div role="status" className="absolute left-1/2 top-1/2 flex -translate-x-1/2 -translate-y-1/2 items-center gap-3 rounded-md bg-white px-4 py-3 font-medium">
           {status === "loading" ? "Nalagam teren …" : (
             <>
               Terena ni bilo mogoče naložiti.
@@ -130,16 +143,16 @@ export function ResortViewer({ resort, options }: Props) {
       )}
 
       {ride && (
-        <div className="fixed bottom-16 left-1/2 flex w-max max-w-[calc(100%-24px)] min-[621px]:left-[calc(50%+170px)] min-[621px]:max-w-[calc(100%-364px)] -translate-x-1/2 items-center gap-3.5 rounded-md bg-white px-3.5 py-2.5">
+        <div className="absolute bottom-16 left-1/2 flex w-max max-w-[calc(100%-24px)] min-[621px]:left-[calc(50%+170px)] min-[621px]:max-w-[calc(100%-364px)] -translate-x-1/2 items-center gap-3.5 rounded-md bg-white px-3.5 py-2.5">
           <span className="tabular-nums">{ride.name}, {ride.kmh} km/h, {ride.altitude} m</span>
           <button type="button" className={control} onClick={() => scene.current?.endRide()}>Končaj</button>
         </div>
       )}
 
-      <footer className="fixed bottom-2 right-2.5 max-w-[calc(100%-20px)] rounded bg-white/80 px-2 py-0.5 text-[13px]">
+      <footer className="absolute bottom-2 right-2.5 max-w-[calc(100%-20px)] rounded bg-white/80 px-2 py-0.5 text-[13px]">
         Teren: ARSO, CC BY 4.0, prek <a className="underline" href="https://mapterhorn.com/attribution">Mapterhorn</a>. Proge, žičnice: ©{" "}
         <a className="underline" href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, ODbL. Satelit: Copernicus Sentinel-2.
       </footer>
-    </main>
+    </section>
   );
 }

@@ -37,6 +37,9 @@ export class ResortScene {
   private controls: OrbitControls;
   private abort = new AbortController();
   private observer: ResizeObserver;
+  /** Ko je 3D prikaz zunaj zaslona, se ne izrisuje. */
+  private visibility: IntersectionObserver;
+  private visible = true;
   private data?: ResortData;
   private heights = new Float32Array();
   private terrain?: THREE.Mesh<THREE.PlaneGeometry, THREE.MeshLambertMaterial>;
@@ -72,6 +75,11 @@ export class ResortScene {
     this.controls.enableDamping = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     this.observer = new ResizeObserver(() => this.resize());
     this.observer.observe(canvas);
+    this.visibility = new IntersectionObserver(([entry]) => {
+      this.visible = entry.isIntersecting;
+      this.updateLoop();
+    });
+    this.visibility.observe(canvas);
     this.resize();
   }
 
@@ -94,11 +102,8 @@ export class ResortScene {
     this.buildLabels();
     this.setLayers(this.layers);
     this.resetCamera();
-    this.renderer.setAnimationLoop((t) => {
-      const dt = Math.min(0.05, (t - this.last) / 1000);
-      this.last = t;
-      this.step(dt);
-    });
+    this.step(0);
+    this.updateLoop();
     return data.pistes;
   }
 
@@ -138,6 +143,7 @@ export class ResortScene {
   dispose() {
     this.abort.abort();
     this.observer.disconnect();
+    this.visibility.disconnect();
     this.renderer.setAnimationLoop(null);
     this.controls.dispose();
     this.scene.traverse((o) => {
@@ -151,6 +157,19 @@ export class ResortScene {
     this.satellite?.then((t) => t.dispose(), () => {});
     this.labelHost.replaceChildren();
     this.renderer.dispose();
+  }
+
+  private updateLoop() {
+    if (!this.data || this.abort.signal.aborted) return;
+    this.renderer.setAnimationLoop(
+      this.visible
+        ? (t) => {
+            const dt = Math.min(0.05, (t - this.last) / 1000);
+            this.last = t;
+            this.step(dt);
+          }
+        : null,
+    );
   }
 
   private async texture(url: string) {

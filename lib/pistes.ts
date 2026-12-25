@@ -23,7 +23,7 @@ const COLORS: Record<Difficulty, string> = {
   expert: "#151515",
   freeride: "#e08a10",
 };
-const NAMES: Record<Difficulty, string> = {
+export const DIFFICULTY_NAMES: Record<Difficulty, string> = {
   novice: "zelo lahka",
   easy: "lahka",
   intermediate: "srednja",
@@ -33,4 +33,4 @@ const NAMES: Record<Difficulty, string> = {
 };
 
 export const pisteColor = (d: Piste["d"]) => (d ? COLORS[d] : undefined) ?? "#7a3fa0";
-export const pisteName = (p: Piste) => p.n || `Proga, ${(p.d && NAMES[p.d]) || "brez oznake"}`;
+export const pisteName = (p: Piste) => p.n || `Proga, ${(p.d && DIFFICULTY_NAMES[p.d]) || "brez oznake"}`;

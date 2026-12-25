@@ -3,6 +3,9 @@ import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
 import { pisteColor, type ResortData, type Ride as RidePiste, type Vec3 } from "./pistes";
 
+/** Različica v naslovu prepreči, da bi se nova koda srečala s starimi podatki iz predpomnilnika. */
+const dataUrl = (file: string) => `/data/${file}?v=${process.env.DATA_VERSION}`;
+
 export type Layers = { satellite: boolean; trees: boolean; pistes: boolean };
 export type RideStatus = { name: string; kmh: number; altitude: number };
 type Callbacks = { onRide: (status: RideStatus | null) => void };
@@ -85,11 +88,10 @@ export class ResortScene {
 
   async load(): Promise<RidePiste[]> {
     const { signal } = this.abort;
-    const base = `/data/${this.slug}`;
     const [data, heightImage, snow] = await Promise.all([
-      get(`${base}.json`, signal).then((r) => r.json() as Promise<ResortData>),
-      getImage(`${base}.png`, signal),
-      this.texture(`${base}.jpg`),
+      get(dataUrl(`${this.slug}.json`), signal).then((r) => r.json() as Promise<ResortData>),
+      getImage(dataUrl(`${this.slug}.png`), signal),
+      this.texture(dataUrl(`${this.slug}.jpg`)),
     ]);
     signal.throwIfAborted();
     this.data = data;
@@ -113,7 +115,7 @@ export class ResortScene {
     if (this.pistes) this.pistes.visible = layers.pistes && !this.ride;
     if (!this.terrain || !this.snow) return;
     if (!layers.satellite) return this.setMap(this.snow);
-    this.satellite ??= this.texture(`/data/${this.slug}-sat.jpg`);
+    this.satellite ??= this.texture(dataUrl(`${this.slug}-sat.jpg`));
     this.satellite.then(
       (map) => this.layers.satellite && !this.abort.signal.aborted && this.setMap(map),
       () => (this.satellite = undefined),

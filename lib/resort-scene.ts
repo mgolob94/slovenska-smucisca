@@ -1,7 +1,7 @@
 import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
-import { pisteColor, pisteName, type Piste, type ResortData, type Vec3 } from "./pistes";
+import { pisteColor, type Piste, type ResortData, type Vec3 } from "./pistes";
 
 export type Layers = { satellite: boolean; trees: boolean; pistes: boolean };
 export type RideStatus = { name: string; kmh: number; altitude: number };
@@ -120,10 +120,10 @@ export class ResortScene {
     );
   }
 
-  startRide(piste: Piste) {
+  startRide(piste: Piste, name: string) {
     const points = piste.p[0][1] < piste.p[piste.p.length - 1][1] ? [...piste.p].reverse() : piste.p;
     const curve = new THREE.CatmullRomCurve3(points.map((p) => new THREE.Vector3(p[0], 0, p[2])), false, "centripetal");
-    this.ride = { name: pisteName(piste), curve, length: curve.getLength(), distance: 0, speed: 4, started: false };
+    this.ride = { name, curve, length: curve.getLength(), distance: 0, speed: 4, started: false };
     this.lastStatus = 0;
     this.controls.enabled = false;
     this.labelHost.hidden = true;

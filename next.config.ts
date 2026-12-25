@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 
 const config: NextConfig = {
+  // Dva korenska layouta (sl, en) potrebujeta skupno stran 404.
+  experimental: { globalNotFound: true },
   async headers() {
     return [
       {

@@ -1,5 +1,6 @@
 import details from "./details.json";
 import index from "./resorts.json";
+import type { Locale } from "./i18n";
 import type { Difficulty } from "./pistes";
 
 export type PisteInfo = { name: string | null; difficulty: Difficulty | null; length: number; top: number; bottom: number; lit: boolean };
@@ -16,7 +17,7 @@ export type ResortDetails = Resort & { details: Details };
 
 const byslug = details as unknown as Record<string, Details>;
 
-export const resorts: ResortDetails[] = index.map((r) => {
+const resorts: ResortDetails[] = index.map((r) => {
   const d = byslug[r.s];
   return {
     slug: r.s,
@@ -29,16 +30,21 @@ export const resorts: ResortDetails[] = index.map((r) => {
   };
 });
 
-export const getResort = (slug: string) => resorts.find((r) => r.slug === slug);
+const NAMES_EN: Record<string, string> = { "kranjska-gora": "Kranjska Gora and Planica" };
+const resortsEn = resorts.map((r) => ({ ...r, name: NAMES_EN[r.slug] ?? r.name }));
 
-function distanceKm(a: Details, b: Details) {
+export const getResorts = (locale: Locale) => (locale === "en" ? resortsEn : resorts);
+export const getResort = (slug: string, locale: Locale) => getResorts(locale).find((r) => r.slug === slug);
+
+type Point = Pick<Details, "lat" | "lon">;
+export function distanceKm(a: Point, b: Point) {
   const rad = Math.PI / 180;
   const x = (b.lon - a.lon) * rad * Math.cos(((a.lat + b.lat) / 2) * rad);
   return Math.hypot(x, (b.lat - a.lat) * rad) * 6371;
 }
 
-export const nearby = (resort: ResortDetails, count = 4) =>
-  resorts
+export const nearby = (resort: ResortDetails, locale: Locale, count = 4) =>
+  getResorts(locale)
     .filter((r) => r.slug !== resort.slug)
     .map((r) => ({ resort: r, km: Math.round(distanceKm(resort.details, r.details)) }))
     .sort((a, b) => a.km - b.km)

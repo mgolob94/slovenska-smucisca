@@ -1,3 +1,5 @@
+import { difficultyName, VIEWER, type Locale } from "./i18n";
+
 export type Difficulty = "novice" | "easy" | "intermediate" | "advanced" | "expert" | "freeride";
 export type Vec3 = [x: number, y: number, z: number];
 export type Piste = { n: string | null; d: Difficulty | null; l: number; p: Vec3[] };
@@ -23,14 +25,6 @@ const COLORS: Record<Difficulty, string> = {
   expert: "#151515",
   freeride: "#e08a10",
 };
-export const DIFFICULTY_NAMES: Record<Difficulty, string> = {
-  novice: "zelo lahka",
-  easy: "lahka",
-  intermediate: "srednja",
-  advanced: "težka",
-  expert: "zelo težka",
-  freeride: "prosta vožnja",
-};
 
 export const pisteColor = (d: Piste["d"]) => (d ? COLORS[d] : undefined) ?? "#7a3fa0";
-export const pisteName = (p: Piste) => p.n || `Proga, ${(p.d && DIFFICULTY_NAMES[p.d]) || "brez oznake"}`;
+export const pisteName = (p: Piste, locale: Locale) => p.n || `${VIEWER[locale].piste}, ${difficultyName(locale, p.d)}`;

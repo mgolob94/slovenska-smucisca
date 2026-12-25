@@ -1,10 +1,17 @@
 import type { MetadataRoute } from "next";
-import { resorts } from "@/lib/resorts";
+import { href, LOCALES } from "@/lib/i18n";
+import { getResorts } from "@/lib/resorts";
+import { languages } from "@/lib/seo";
 import { absolute, DATA_DATE } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
-    { url: absolute("/"), lastModified: DATA_DATE, images: [absolute("/images/krvavec.jpg")] },
-    ...resorts.map(({ slug }) => ({ url: absolute(`/${slug}`), lastModified: DATA_DATE, images: [absolute(`/images/${slug}.jpg`)] })),
-  ];
+  const pages = [undefined, ...getResorts("sl").map((r) => r.slug)];
+  return LOCALES.flatMap((locale) =>
+    pages.map((slug) => ({
+      url: absolute(href(locale, slug)),
+      lastModified: DATA_DATE,
+      alternates: { languages: languages(slug, absolute) },
+      images: [absolute(`/images/${slug ?? "hero"}.jpg`)],
+    })),
+  );
 }

@@ -1,0 +1,72 @@
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      APP_ENV: ${{ secrets.APP_ENV }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Default Dockerfile for Next.js
+        run: |
+          [ -f Dockerfile ] && exit 0
+          grep -q '"next"' package.json || { echo "::error::Add a Dockerfile; automatic setup supports Next.js only"; exit 1; }
+          cat > Dockerfile <<'DOCKER'
+          # syntax=docker/dockerfile:1
+          FROM node:22-bookworm-slim
+          WORKDIR /app
+          ENV NEXT_TELEMETRY_DISABLED=1
+          COPY . .
+          RUN corepack enable && \
+              if [ -f pnpm-lock.yaml ]; then pnpm install --frozen-lockfile; \
+              elif [ -f yarn.lock ]; then yarn install --frozen-lockfile; \
+              else npm ci; fi
+          RUN --mount=type=secret,id=app_env sh -c 'while IFS= read -r l || [ -n "$l" ]; do case "$l" in ""|\#*) ;; *=*) export "$l" ;; esac; done < /run/secrets/app_env; npm run build'
+          RUN chown -R node:node .next
+          ENV NODE_ENV=production PORT=3000 HOSTNAME=0.0.0.0
+          USER node
+          EXPOSE 3000
+          CMD ["node_modules/.bin/next", "start"]
+          DOCKER
+          printf '%s\n' node_modules .next .git '.env*' > .dockerignore
+
+      - name: Build and push image
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          image="ghcr.io/${GITHUB_REPOSITORY,,}:${GITHUB_SHA}"
+          echo "IMAGE=$image" >> "$GITHUB_ENV"
+          printf '%s' "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          # NEXT_PUBLIC_* values end up in the browser bundle anyway, so build args are fine for them.
+          args=()
+          while IFS= read -r l; do [[ $l == NEXT_PUBLIC_*=* ]] && args+=(--build-arg "$l"); done <<< "$APP_ENV"
+          docker build --secret id=app_env,env=APP_ENV "${args[@]}" -t "$image" .
+          docker push "$image"
+
+      - name: Deploy
+        env:
+          TOKEN: ${{ github.token }}
+          SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          umask 077
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          printf '%s\n%s\n%s\n%s' "$IMAGE" "$GITHUB_ACTOR" "$TOKEN" "$APP_ENV" |
+            ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes paas@5.75.188.127

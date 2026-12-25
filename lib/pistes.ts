@@ -1,0 +1,36 @@
+export type Difficulty = "novice" | "easy" | "intermediate" | "advanced" | "expert" | "freeride";
+export type Vec3 = [x: number, y: number, z: number];
+export type Piste = { n: string | null; d: Difficulty | null; l: number; p: Vec3[] };
+
+/** Vsebina public/data/<slug>.json. Metri; x = vzhod, y = nadmorska višina, z = jug. */
+export type ResortData = {
+  size: [width: number, depth: number];
+  n: [columns: number, rows: number];
+  min: number;
+  max: number;
+  pistes: Piste[];
+  lifts: { n: string | null; t: string; o: string | null; l: number; p: Vec3[]; y: Vec3[] }[];
+  /** [višina tal, višina stavbe, x0, z0, x1, z1 ...] */
+  b: [base: number, height: number, outline: number[]][];
+  peaks: [name: string, position: Vec3][];
+};
+
+const COLORS: Record<Difficulty, string> = {
+  novice: "#2f9e4f",
+  easy: "#1f6fe0",
+  intermediate: "#d92b2b",
+  advanced: "#151515",
+  expert: "#151515",
+  freeride: "#e08a10",
+};
+const NAMES: Record<Difficulty, string> = {
+  novice: "zelo lahka",
+  easy: "lahka",
+  intermediate: "srednja",
+  advanced: "težka",
+  expert: "zelo težka",
+  freeride: "prosta vožnja",
+};
+
+export const pisteColor = (d: Piste["d"]) => (d ? COLORS[d] : undefined) ?? "#7a3fa0";
+export const pisteName = (p: Piste) => p.n || `Proga, ${(p.d && NAMES[p.d]) || "brez oznake"}`;

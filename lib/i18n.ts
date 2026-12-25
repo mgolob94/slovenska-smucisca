@@ -49,14 +49,14 @@ export const rangeName = (locale: Locale, range: string) => (locale === "en" ? R
 export const VIEWER = {
   sl: {
     all: "Slovenska smučišča", resort: "Smučišče", map: "3D zemljevid", satellite: "Satelit", trees: "Drevesa", pistes: "Proge",
-    to: "do", mapped: "km vrisanih prog", lifts: "naprav", pick: "Izberi progo za spust.",
-    none: "Za to smučišče na zemljevidu ni potrjenih imen prog, zato spust ni na voljo.", loading: "Nalagam teren …", failed: "Terena ni bilo mogoče naložiti.",
+    to: "do", mapped: "km vrisanih prog", lifts: "naprav", unnamed: "Neimenovana proga", pick: "Izberi progo za spust.",
+    none: "Za to smučišče na zemljevidu ni vrisanih prog, zato spust ni na voljo.", loading: "Nalagam teren …", failed: "Terena ni bilo mogoče naložiti.",
     retry: "Poskusi znova", end: "Končaj", terrain: "Teren", via: "prek", credits: "Proge, žičnice", satelliteCredit: "Satelit",
   },
   en: {
     all: "Ski resorts in Slovenia", resort: "Ski resort", map: "3D map", satellite: "Satellite", trees: "Trees", pistes: "Pistes",
-    to: "to", mapped: "km of mapped pistes", lifts: "lifts", pick: "Pick a piste to ride down.",
-    none: "The map has no confirmed piste names for this resort, so there is no ride.", loading: "Loading terrain…", failed: "The terrain could not be loaded.",
+    to: "to", mapped: "km of mapped pistes", lifts: "lifts", unnamed: "Unnamed piste", pick: "Pick a piste to ride down.",
+    none: "The map has no pistes for this resort, so there is no ride.", loading: "Loading terrain…", failed: "The terrain could not be loaded.",
     retry: "Try again", end: "Stop", terrain: "Terrain", via: "via", credits: "Pistes, lifts", satelliteCredit: "Satellite",
   },
 } satisfies Record<Locale, Record<string, string>>;

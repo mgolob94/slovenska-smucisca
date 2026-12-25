@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ResortIntro } from "@/components/resort-intro";
 import { difficultyName, fmt as format, href, liftType, type Locale } from "@/lib/i18n";
-import { pisteColor, type Difficulty } from "@/lib/pistes";
+import { pisteColor, pisteName, type Difficulty } from "@/lib/pistes";
 import { distanceKm, nearby, type ResortDetails } from "@/lib/resorts";
 
 const TEXT = {
@@ -82,7 +82,7 @@ export function ResortDetailsSection({ locale, resort }: { locale: Locale; resor
                 <tbody>
                   {d.pistes.map((p, i) => (
                     <tr key={i} className="border-t border-[#e6ecf0]">
-                      <th scope="row" className={`${cell} font-semibold`}>{p.name}{p.lit && <span className="font-normal"> ({t.lit})</span>}</th>
+                      <th scope="row" className={`${cell} font-semibold`}>{pisteName(p.name, p.number, locale)}{p.lit && <span className="font-normal"> ({t.lit})</span>}</th>
                       <td className={cell}><span className="mr-2 inline-block size-3 rounded-full" style={{ background: pisteColor(p.difficulty) }} />{label(p.difficulty)}</td>
                       <td className={num}>{fmt(p.length)} m</td>
                       <td className={num}>{fmt(p.top - p.bottom)} m</td>

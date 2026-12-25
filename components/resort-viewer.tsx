@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { OperationStatus } from "@/components/operation-status";
 import { LanguageLink } from "@/components/language-link";
-import { pisteColor, type Ride } from "@/lib/pistes";
+import { pisteColor, pisteName, type Ride } from "@/lib/pistes";
 import { href, VIEWER, type Locale } from "@/lib/i18n";
 import type { Layers, ResortScene, RideStatus } from "@/lib/resort-scene";
 import type { Resort } from "@/lib/resorts";
@@ -126,11 +126,11 @@ export function ResortViewer({ locale, resort, options }: Props) {
                 <li key={i} className="border-b border-[#e6ecf0]">
                   <button
                     type="button"
-                    onClick={() => scene.current?.startRide(piste)}
+                    onClick={() => scene.current?.startRide(piste, pisteName(piste.n, piste.i, locale))}
                     className="flex min-h-11 w-full cursor-pointer items-center gap-2.5 px-1 text-left hover:bg-[#eef4f8]"
                   >
                     <span className="size-3.5 shrink-0 rounded-full" style={{ background: pisteColor(piste.d) }} />
-                    <span className="min-w-0">{piste.n}</span>
+                    <span className="min-w-0">{pisteName(piste.n, piste.i, locale)}</span>
                     <span className="ml-auto shrink-0 text-sm text-[#4a5d6c]">{piste.l} m</span>
                   </button>
                 </li>

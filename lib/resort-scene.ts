@@ -122,10 +122,10 @@ export class ResortScene {
     );
   }
 
-  startRide(piste: RidePiste) {
+  startRide(piste: RidePiste, name: string) {
     const points = piste.p[0][1] < piste.p[piste.p.length - 1][1] ? [...piste.p].reverse() : piste.p;
     const curve = new THREE.CatmullRomCurve3(points.map((p) => new THREE.Vector3(p[0], 0, p[2])), false, "centripetal");
-    this.ride = { name: piste.n, curve, length: curve.getLength(), distance: 0, speed: 4, started: false };
+    this.ride = { name, curve, length: curve.getLength(), distance: 0, speed: 4, started: false };
     this.lastStatus = 0;
     this.controls.enabled = false;
     this.labelHost.hidden = true;
@@ -349,8 +349,8 @@ export class ResortScene {
   private buildLabels() {
     const { peaks, lifts, rides } = this.data!;
     const items: [string, Vec3, number, string?][] = [
+      ...rides.map((r): [string, Vec3, number, string] => [r.n ?? String(r.i), r.p[Math.floor(r.p.length * 0.4)], 8, pisteColor(r.d)]),
       ...peaks.map(([name, p]): [string, Vec3, number] => [`${name} ${Math.round(p[1])} m`, p, 12]),
-      ...rides.map((r): [string, Vec3, number, string] => [r.n, r.p[Math.floor(r.p.length * 0.4)], 8, pisteColor(r.d)]),
       ...lifts.filter((l) => l.n && l.l > 300).map((l): [string, Vec3, number] => [l.n!, l.p[Math.floor(l.p.length / 2)], 22]),
     ];
     this.labels = items.map(([text, [x, , z], lift, color]) => {

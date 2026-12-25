@@ -9,6 +9,7 @@ export const SOURCE_SLUGS: Record<string, string> = {
 };
 
 type Count = { open: number; total: number };
+/** hours je null, ko vir javi, da smučišče trenutno ne obratuje. */
 export type Operation = { hours: string | null; lifts: Count | null; pistes: Count | null };
 export type OperationReport = { checkedAt: string; resorts: Record<string, Operation> };
 

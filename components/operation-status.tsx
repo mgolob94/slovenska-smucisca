@@ -6,14 +6,21 @@ import { SOURCE_SLUGS, SOURCE_URL, type OperationReport } from "@/lib/operation"
 
 const TEXT = {
   sl: {
-    open: "Danes obratuje", closed: "Danes ne obratuje", lifts: "naprav", pistes: "prog", of: "od", loading: "Preverjam obratovanje …",
+    open: "Obratuje", closed: "Trenutno zaprto", today: "danes", lifts: "naprav", pistes: "prog", of: "od", loading: "Preverjam obratovanje …",
     unknown: "Obratovanja ni bilo mogoče preveriti.", source: "Snežni telefon", checked: "preverjeno ob", kobla: "Kozji hrbet", kanin: "slovenska stran",
   },
   en: {
-    open: "Open today", closed: "Closed today", lifts: "lifts", pistes: "pistes", of: "of", loading: "Checking opening status…",
+    open: "Open", closed: "Closed right now", today: "today", lifts: "lifts", pistes: "pistes", of: "of", loading: "Checking opening status…",
     unknown: "Opening status could not be checked.", source: "Snežni telefon", checked: "checked at", kobla: "Kozji hrbet", kanin: "Slovenian side",
   },
 };
+
+/** Vir po koncu delovnega časa pri nekaterih smučiščih pusti ure, pri drugih javi zaprto; zato uro preverimo sami. */
+function isOpenNow(hours: string) {
+  const time = new Date().toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Ljubljana" });
+  const [from, to] = hours.split("–").map((h) => h.padStart(5, "0"));
+  return time >= from && time < to;
+}
 
 let shared: { at: number; request: Promise<OperationReport | null> } | null = null;
 
@@ -50,16 +57,16 @@ export function OperationStatus({ locale, slug, detailed = false }: { locale: Lo
       </p>
     );
   }
-  const open = now.hours !== null;
+  const open = now.hours !== null && isOpenNow(now.hours);
   return (
     <div className={detailed ? "min-h-12 shrink-0" : "min-h-6"}>
       <p>
         <span aria-hidden className={`mr-2 inline-block size-2.5 rounded-full ${open ? "bg-[#2f9e4f]" : "bg-[#8fa3b3]"}`} />
         <strong className="font-semibold">{open ? t.open : t.closed}</strong>
         {part && ` (${part})`}
-        {open && ` ${now.hours}`}
-        {open && now.lifts && `, ${now.lifts.open} ${t.of} ${now.lifts.total} ${t.lifts}`}
-        {open && detailed && now.pistes && `, ${now.pistes.open} ${t.of} ${now.pistes.total} ${t.pistes}`}
+        {now.hours && `, ${t.today} ${now.hours}`}
+        {now.hours && now.lifts && `, ${now.lifts.open} ${t.of} ${now.lifts.total} ${t.lifts}`}
+        {now.hours && detailed && now.pistes && `, ${now.pistes.open} ${t.of} ${now.pistes.total} ${t.pistes}`}
       </p>
       {detailed && report && (
         <p className="text-sm text-[#4a5d6c]">

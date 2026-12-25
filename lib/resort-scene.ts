@@ -1,7 +1,7 @@
 import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
-import { pisteColor, type Piste, type ResortData, type Vec3 } from "./pistes";
+import { pisteColor, type ResortData, type Ride as RidePiste, type Vec3 } from "./pistes";
 
 export type Layers = { satellite: boolean; trees: boolean; pistes: boolean };
 export type RideStatus = { name: string; kmh: number; altitude: number };
@@ -47,7 +47,7 @@ export class ResortScene {
   private satellite?: Promise<THREE.Texture>;
   private trees?: THREE.Object3D;
   private pistes?: THREE.Object3D;
-  private labels: { element: HTMLElement; position: THREE.Vector3; width: number }[] = [];
+  private labels: { element: HTMLElement; position: THREE.Vector3; width: number; piste: boolean }[] = [];
   private layers: Layers = { satellite: false, trees: true, pistes: true };
   private ride: Ride | null = null;
   private last = 0;
@@ -83,7 +83,7 @@ export class ResortScene {
     this.resize();
   }
 
-  async load(): Promise<Piste[]> {
+  async load(): Promise<RidePiste[]> {
     const { signal } = this.abort;
     const base = `/data/${this.slug}`;
     const [data, heightImage, snow] = await Promise.all([
@@ -104,7 +104,7 @@ export class ResortScene {
     this.resetCamera();
     this.step(0);
     this.updateLoop();
-    return data.pistes;
+    return data.rides;
   }
 
   setLayers(layers: Layers) {
@@ -120,7 +120,7 @@ export class ResortScene {
     );
   }
 
-  startRide(piste: Piste, name: string) {
+  startRide(piste: RidePiste, name: string) {
     const points = piste.p[0][1] < piste.p[piste.p.length - 1][1] ? [...piste.p].reverse() : piste.p;
     const curve = new THREE.CatmullRomCurve3(points.map((p) => new THREE.Vector3(p[0], 0, p[2])), false, "centripetal");
     this.ride = { name, curve, length: curve.getLength(), distance: 0, speed: 4, started: false };
@@ -345,26 +345,30 @@ export class ResortScene {
   }
 
   private buildLabels() {
-    const { peaks, lifts } = this.data!;
-    const items: [string, Vec3, number][] = [
+    const { peaks, lifts, rides } = this.data!;
+    const items: [string, Vec3, number, string?][] = [
       ...peaks.map(([name, p]): [string, Vec3, number] => [`${name} ${Math.round(p[1])} m`, p, 12]),
+      ...rides.map((r): [string, Vec3, number, string] => [r.n ?? r.c ?? "", r.p[Math.floor(r.p.length * 0.4)], 8, pisteColor(r.d)]),
       ...lifts.filter((l) => l.n && l.l > 300).map((l): [string, Vec3, number] => [l.n!, l.p[Math.floor(l.p.length / 2)], 22]),
     ];
-    this.labels = items.map(([text, [x, , z], lift]) => {
+    this.labels = items.map(([text, [x, , z], lift, color]) => {
       const element = document.createElement("span");
       element.textContent = text;
+      if (color) {
+        element.style.cssText = `background:#fff;border:2px solid ${color};border-radius:4px;padding:0 5px;text-shadow:none;line-height:1.3`;
+      }
       this.labelHost.append(element);
-      return { element, width: text.length * 7.5, position: new THREE.Vector3(x, this.heightAt(x, z) + lift, z) };
+      return { element, piste: !!color, width: text.length * 7.5 + (color ? 14 : 0), position: new THREE.Vector3(x, this.heightAt(x, z) + lift, z) };
     });
   }
 
   private placeLabels() {
     const used: { x: number; y: number; width: number }[] = [];
-    for (const { element, position, width } of this.labels) {
+    for (const { element, position, width, piste } of this.labels) {
       this.v.copy(position).project(this.camera);
       const x = ((this.v.x + 1) / 2) * this.width, y = ((1 - this.v.y) / 2) * this.height;
-      const visible = this.v.z < 1 && x > 0 && x < this.width && y > 0 && y < this.height
-        && !used.some((u) => Math.abs(u.x - x) < (u.width + width) / 2 && Math.abs(u.y - y) < 18);
+      const visible = (!piste || this.layers.pistes) && this.v.z < 1 && x > 0 && x < this.width && y > 0 && y < this.height
+        && !used.some((u) => Math.abs(u.x - x) < (u.width + width) / 2 && Math.abs(u.y - y) < 24);
       element.style.display = visible ? "" : "none";
       if (!visible) continue;
       used.push({ x, y, width });

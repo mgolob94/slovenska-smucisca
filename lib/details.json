@@ -8,6 +8,7 @@
   "pistes": [
    {
     "name": null,
+    "code": "A",
     "difficulty": "intermediate",
     "length": 714,
     "top": 771,
@@ -16,6 +17,7 @@
    },
    {
     "name": null,
+    "code": "B",
     "difficulty": "easy",
     "length": 697,
     "top": 896,
@@ -24,6 +26,7 @@
    },
    {
     "name": null,
+    "code": "C",
     "difficulty": "easy",
     "length": 506,
     "top": 817,
@@ -32,6 +35,7 @@
    },
    {
     "name": null,
+    "code": "D",
     "difficulty": "intermediate",
     "length": 400,
     "top": 896,
@@ -92,6 +96,20 @@
     "name": "Vrhek",
     "altitude": 750
    }
+  ],
+  "difficultyKm": [
+   [
+    "easy",
+    1.2
+   ],
+   [
+    "intermediate",
+    1.11
+   ]
+  ],
+  "range_m": [
+   468,
+   896
   ]
  },
  "kranjska-gora": {
@@ -102,87 +120,17 @@
   "lon": 13.737934,
   "pistes": [
    {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 1506,
-    "top": 1110,
-    "bottom": 817,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 1495,
-    "top": 1278,
-    "bottom": 836,
-    "lit": false
-   },
-   {
     "name": "Poligon FIS",
+    "code": null,
     "difficulty": "advanced",
-    "length": 1244,
+    "length": 1263,
     "top": 1275,
-    "bottom": 836,
+    "bottom": 837,
     "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 1101,
-    "top": 1178,
-    "bottom": 862,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 1058,
-    "top": 1054,
-    "bottom": 807,
-    "lit": true
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 948,
-    "top": 992,
-    "bottom": 842,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 848,
-    "top": 993,
-    "bottom": 856,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "advanced",
-    "length": 839,
-    "top": 1057,
-    "bottom": 822,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 814,
-    "top": 962,
-    "bottom": 850,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 795,
-    "top": 995,
-    "bottom": 812,
-    "lit": true
    },
    {
     "name": "Poligon Podles",
+    "code": null,
     "difficulty": "intermediate",
     "length": 744,
     "top": 1012,
@@ -191,14 +139,88 @@
    },
    {
     "name": null,
+    "code": "A",
     "difficulty": "intermediate",
-    "length": 723,
+    "length": 2218,
     "top": 1568,
-    "bottom": 1278,
+    "bottom": 836,
     "lit": false
    },
    {
     "name": null,
+    "code": "B",
+    "difficulty": "intermediate",
+    "length": 1536,
+    "top": 1112,
+    "bottom": 817,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "C",
+    "difficulty": "intermediate",
+    "length": 1101,
+    "top": 1178,
+    "bottom": 862,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "D",
+    "difficulty": "easy",
+    "length": 1058,
+    "top": 1054,
+    "bottom": 807,
+    "lit": true
+   },
+   {
+    "name": null,
+    "code": "E",
+    "difficulty": "easy",
+    "length": 948,
+    "top": 992,
+    "bottom": 842,
+    "lit": true
+   },
+   {
+    "name": null,
+    "code": "F",
+    "difficulty": "easy",
+    "length": 848,
+    "top": 993,
+    "bottom": 856,
+    "lit": true
+   },
+   {
+    "name": null,
+    "code": "G",
+    "difficulty": "intermediate",
+    "length": 845,
+    "top": 1030,
+    "bottom": 820,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "H",
+    "difficulty": "easy",
+    "length": 814,
+    "top": 962,
+    "bottom": 850,
+    "lit": true
+   },
+   {
+    "name": null,
+    "code": "I",
+    "difficulty": "easy",
+    "length": 795,
+    "top": 995,
+    "bottom": 812,
+    "lit": true
+   },
+   {
+    "name": null,
+    "code": "J",
     "difficulty": "intermediate",
     "length": 608,
     "top": 1113,
@@ -207,30 +229,52 @@
    },
    {
     "name": null,
+    "code": "K",
     "difficulty": "intermediate",
-    "length": 552,
-    "top": 948,
-    "bottom": 820,
+    "length": 543,
+    "top": 1219,
+    "bottom": 1116,
     "lit": false
    },
    {
     "name": null,
-    "difficulty": "intermediate",
-    "length": 512,
-    "top": 1216,
-    "bottom": 1124,
-    "lit": false
-   },
-   {
-    "name": null,
+    "code": "L",
     "difficulty": "easy",
     "length": 506,
     "top": 917,
     "bottom": 844,
+    "lit": true
+   },
+   {
+    "name": null,
+    "code": "M",
+    "difficulty": "easy",
+    "length": 478,
+    "top": 882,
+    "bottom": 810,
+    "lit": true
+   },
+   {
+    "name": null,
+    "code": "N",
+    "difficulty": "advanced",
+    "length": 478,
+    "top": 1064,
+    "bottom": 952,
     "lit": false
    },
    {
     "name": null,
+    "code": "O",
+    "difficulty": "easy",
+    "length": 416,
+    "top": 876,
+    "bottom": 852,
+    "lit": true
+   },
+   {
+    "name": null,
+    "code": "P",
     "difficulty": "intermediate",
     "length": 415,
     "top": 1253,
@@ -239,6 +283,7 @@
    },
    {
     "name": null,
+    "code": "Q",
     "difficulty": "intermediate",
     "length": 413,
     "top": 940,
@@ -247,30 +292,34 @@
    },
    {
     "name": null,
+    "code": "R",
     "difficulty": "easy",
-    "length": 410,
+    "length": 409,
     "top": 870,
     "bottom": 820,
-    "lit": false
+    "lit": true
    },
    {
     "name": null,
+    "code": "S",
     "difficulty": "intermediate",
-    "length": 388,
-    "top": 865,
-    "bottom": 845,
+    "length": 390,
+    "top": 1084,
+    "bottom": 1035,
     "lit": false
    },
    {
     "name": null,
-    "difficulty": "easy",
-    "length": 371,
-    "top": 876,
-    "bottom": 856,
+    "code": "T",
+    "difficulty": "intermediate",
+    "length": 347,
+    "top": 1034,
+    "bottom": 972,
     "lit": false
    },
    {
     "name": null,
+    "code": "U",
     "difficulty": "intermediate",
     "length": 327,
     "top": 1217,
@@ -279,30 +328,16 @@
    },
    {
     "name": null,
+    "code": "V",
     "difficulty": "easy",
     "length": 302,
     "top": 858,
     "bottom": 838,
-    "lit": false
+    "lit": true
    },
    {
     "name": null,
-    "difficulty": "intermediate",
-    "length": 293,
-    "top": 1030,
-    "bottom": 948,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 286,
-    "top": 875,
-    "bottom": 861,
-    "lit": false
-   },
-   {
-    "name": null,
+    "code": "W",
     "difficulty": "advanced",
     "length": 284,
     "top": 1278,
@@ -311,22 +346,16 @@
    },
    {
     "name": null,
-    "difficulty": "intermediate",
-    "length": 284,
-    "top": 1069,
-    "bottom": 1035,
-    "lit": false
-   },
-   {
-    "name": null,
+    "code": "X",
     "difficulty": "easy",
     "length": 281,
     "top": 943,
     "bottom": 908,
-    "lit": false
+    "lit": true
    },
    {
     "name": null,
+    "code": "Y",
     "difficulty": "intermediate",
     "length": 275,
     "top": 865,
@@ -335,14 +364,16 @@
    },
    {
     "name": null,
+    "code": "Z",
     "difficulty": "easy",
     "length": 269,
     "top": 917,
     "bottom": 875,
-    "lit": false
+    "lit": true
    },
    {
     "name": null,
+    "code": "AA",
     "difficulty": "intermediate",
     "length": 264,
     "top": 892,
@@ -351,242 +382,29 @@
    },
    {
     "name": null,
-    "difficulty": "easy",
-    "length": 250,
-    "top": 882,
-    "bottom": 836,
-    "lit": true
-   },
-   {
-    "name": null,
-    "difficulty": "advanced",
-    "length": 248,
-    "top": 1064,
-    "bottom": 993,
-    "lit": false
-   },
-   {
-    "name": null,
+    "code": "AB",
     "difficulty": "easy",
     "length": 243,
     "top": 848,
     "bottom": 825,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "advanced",
-    "length": 229,
-    "top": 993,
-    "bottom": 952,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 228,
-    "top": 836,
-    "bottom": 810,
     "lit": true
    },
    {
     "name": null,
-    "difficulty": "intermediate",
-    "length": 198,
-    "top": 1034,
-    "bottom": 989,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 183,
-    "top": 921,
-    "bottom": 891,
-    "lit": false
-   },
-   {
-    "name": null,
+    "code": "AC",
     "difficulty": "easy",
-    "length": 179,
-    "top": 904,
-    "bottom": 862,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 161,
+    "length": 234,
     "top": 870,
-    "bottom": 855,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 141,
-    "top": 1058,
-    "bottom": 1037,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "advanced",
-    "length": 138,
-    "top": 1110,
-    "bottom": 1057,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 133,
-    "top": 936,
-    "bottom": 917,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 132,
-    "top": 989,
-    "bottom": 971,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 128,
-    "top": 860,
-    "bottom": 848,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 118,
-    "top": 1117,
-    "bottom": 1116,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 109,
-    "top": 1113,
-    "bottom": 1081,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 109,
-    "top": 854,
-    "bottom": 834,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 103,
-    "top": 825,
-    "bottom": 817,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "advanced",
-    "length": 84,
-    "top": 1172,
-    "bottom": 1137,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 77,
-    "top": 875,
-    "bottom": 864,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 75,
-    "top": 809,
-    "bottom": 807,
+    "bottom": 846,
     "lit": true
    },
    {
     "name": null,
-    "difficulty": "easy",
-    "length": 73,
-    "top": 855,
-    "bottom": 846,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 73,
-    "top": 842,
-    "bottom": 841,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 67,
-    "top": 812,
-    "bottom": 810,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 60,
-    "top": 915,
-    "bottom": 910,
-    "lit": false
-   },
-   {
-    "name": null,
+    "code": "AD",
     "difficulty": "intermediate",
-    "length": 57,
-    "top": 1084,
-    "bottom": 1070,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 56,
-    "top": 930,
-    "bottom": 913,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 50,
-    "top": 926,
-    "bottom": 918,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 49,
-    "top": 1070,
-    "bottom": 1069,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 45,
-    "top": 856,
-    "bottom": 852,
+    "length": 220,
+    "top": 916,
+    "bottom": 891,
     "lit": false
    }
   ],
@@ -793,6 +611,28 @@
     "name": "Zadnja Ponca / Ponza di Dietro",
     "altitude": 2239
    }
+  ],
+  "difficultyKm": [
+   [
+    "novice",
+    0.05
+   ],
+   [
+    "easy",
+    8.95
+   ],
+   [
+    "intermediate",
+    11.34
+   ],
+   [
+    "advanced",
+    2.25
+   ]
+  ],
+  "range_m": [
+   807,
+   1568
   ]
  },
  "kope": {
@@ -803,71 +643,8 @@
   "lon": 15.193848,
   "pistes": [
    {
-    "name": null,
-    "difficulty": "advanced",
-    "length": 1584,
-    "top": 1477,
-    "bottom": 1006,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 1256,
-    "top": 1534,
-    "bottom": 1341,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 1066,
-    "top": 1470,
-    "bottom": 1182,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 958,
-    "top": 1532,
-    "bottom": 1347,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 853,
-    "top": 1522,
-    "bottom": 1309,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 661,
-    "top": 1182,
-    "bottom": 1006,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 441,
-    "top": 1500,
-    "bottom": 1382,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 301,
-    "top": 1523,
-    "bottom": 1481,
-    "lit": false
-   },
-   {
     "name": "Sedlo",
+    "code": null,
     "difficulty": "novice",
     "length": 264,
     "top": 1406,
@@ -876,18 +653,74 @@
    },
    {
     "name": null,
-    "difficulty": "easy",
-    "length": 243,
-    "top": 1535,
-    "bottom": 1497,
+    "code": "A",
+    "difficulty": "intermediate",
+    "length": 1727,
+    "top": 1470,
+    "bottom": 1006,
     "lit": false
    },
    {
     "name": null,
+    "code": "B",
+    "difficulty": "advanced",
+    "length": 1584,
+    "top": 1477,
+    "bottom": 1006,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "C",
     "difficulty": "easy",
-    "length": 59,
-    "top": 1481,
+    "length": 1256,
+    "top": 1534,
+    "bottom": 1341,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "D",
+    "difficulty": "easy",
+    "length": 959,
+    "top": 1532,
+    "bottom": 1347,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "E",
+    "difficulty": "intermediate",
+    "length": 853,
+    "top": 1522,
+    "bottom": 1309,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "F",
+    "difficulty": "intermediate",
+    "length": 441,
+    "top": 1500,
+    "bottom": 1382,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "G",
+    "difficulty": "easy",
+    "length": 360,
+    "top": 1523,
     "bottom": 1478,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "H",
+    "difficulty": "easy",
+    "length": 243,
+    "top": 1535,
+    "bottom": 1497,
     "lit": false
    }
   ],
@@ -984,6 +817,28 @@
     "name": "Ertarjev vrh",
     "altitude": 1227
    }
+  ],
+  "difficultyKm": [
+   [
+    "novice",
+    0.26
+   ],
+   [
+    "easy",
+    2.82
+   ],
+   [
+    "intermediate",
+    3.02
+   ],
+   [
+    "advanced",
+    1.58
+   ]
+  ],
+  "range_m": [
+   1006,
+   1535
   ]
  },
  "kanin": {
@@ -995,6 +850,7 @@
   "pistes": [
    {
     "name": "Pista 9 - Canin Turistica",
+    "code": null,
     "difficulty": "intermediate",
     "length": 2983,
     "top": 1852,
@@ -1002,15 +858,8 @@
     "lit": false
    },
    {
-    "name": null,
-    "difficulty": "freeride",
-    "length": 2953,
-    "top": 2065,
-    "bottom": 1273,
-    "lit": false
-   },
-   {
     "name": "Pista 12 - Prevala",
+    "code": null,
     "difficulty": "intermediate",
     "length": 1718,
     "top": 2134,
@@ -1018,23 +867,8 @@
     "lit": false
    },
    {
-    "name": null,
-    "difficulty": "freeride",
-    "length": 1571,
-    "top": 1232,
-    "bottom": 1073,
-    "lit": false
-   },
-   {
-    "name": "Proga 4",
-    "difficulty": "easy",
-    "length": 1033,
-    "top": 2242,
-    "bottom": 2072,
-    "lit": false
-   },
-   {
     "name": "Pista 8 - Canin Agonistica",
+    "code": null,
     "difficulty": "advanced",
     "length": 1032,
     "top": 1450,
@@ -1042,47 +876,8 @@
     "lit": false
    },
    {
-    "name": "Proga 1",
-    "difficulty": "intermediate",
-    "length": 1006,
-    "top": 2226,
-    "bottom": 1907,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "freeride",
-    "length": 996,
-    "top": 1065,
-    "bottom": 982,
-    "lit": false
-   },
-   {
-    "name": "Proga 7a",
-    "difficulty": "intermediate",
-    "length": 878,
-    "top": 2293,
-    "bottom": 2063,
-    "lit": false
-   },
-   {
-    "name": "Proga 2",
-    "difficulty": "intermediate",
-    "length": 776,
-    "top": 1866,
-    "bottom": 1632,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "freeride",
-    "length": 683,
-    "top": 1254,
-    "bottom": 1110,
-    "lit": false
-   },
-   {
     "name": "Pista 15 - Gilberti",
+    "code": null,
     "difficulty": "easy",
     "length": 583,
     "top": 1858,
@@ -1090,15 +885,8 @@
     "lit": false
    },
    {
-    "name": null,
-    "difficulty": "freeride",
-    "length": 553,
-    "top": 1586,
-    "bottom": 1426,
-    "lit": false
-   },
-   {
     "name": "Pista 13 - Rifugio CAI 1",
+    "code": null,
     "difficulty": "easy",
     "length": 536,
     "top": 1852,
@@ -1106,15 +894,8 @@
     "lit": false
    },
    {
-    "name": null,
-    "difficulty": "freeride",
-    "length": 530,
-    "top": 1426,
-    "bottom": 1329,
-    "lit": false
-   },
-   {
     "name": "Pista 9b - Variante Turistica Bassa",
+    "code": null,
     "difficulty": "intermediate",
     "length": 526,
     "top": 1595,
@@ -1123,6 +904,7 @@
    },
    {
     "name": "Pista 9a - Variante Turistica Alta",
+    "code": null,
     "difficulty": "advanced",
     "length": 446,
     "top": 1737,
@@ -1130,15 +912,8 @@
     "lit": false
    },
    {
-    "name": "Proga 3",
-    "difficulty": "intermediate",
-    "length": 426,
-    "top": 2048,
-    "bottom": 1907,
-    "lit": false
-   },
-   {
     "name": "Pista 14 - Rifugio CAI 2",
+    "code": null,
     "difficulty": "easy",
     "length": 413,
     "top": 1837,
@@ -1146,23 +921,8 @@
     "lit": false
    },
    {
-    "name": "Proga 3",
-    "difficulty": "intermediate",
-    "length": 358,
-    "top": 1894,
-    "bottom": 1752,
-    "lit": false
-   },
-   {
-    "name": "Proga 6",
-    "difficulty": "easy",
-    "length": 355,
-    "top": 2293,
-    "bottom": 2217,
-    "lit": false
-   },
-   {
     "name": "Pista b - Skiweg Gilberti - Canin",
+    "code": null,
     "difficulty": "intermediate",
     "length": 294,
     "top": 1838,
@@ -1171,6 +931,7 @@
    },
    {
     "name": "Pista a - Skiweg Canin A. - Canin T. - Parcheggio",
+    "code": null,
     "difficulty": "easy",
     "length": 289,
     "top": 1156,
@@ -1178,23 +939,8 @@
     "lit": false
    },
    {
-    "name": null,
-    "difficulty": "freeride",
-    "length": 286,
-    "top": 1273,
-    "bottom": 1267,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "freeride",
-    "length": 238,
-    "top": 1267,
-    "bottom": 1232,
-    "lit": false
-   },
-   {
     "name": "Pista 10 - Campo Scuola 1",
+    "code": null,
     "difficulty": "novice",
     "length": 219,
     "top": 1186,
@@ -1202,139 +948,12 @@
     "lit": false
    },
    {
-    "name": null,
-    "difficulty": "freeride",
-    "length": 215,
-    "top": 1329,
-    "bottom": 1254,
-    "lit": false
-   },
-   {
     "name": "Pista 11 - Campo Scuola 2",
+    "code": null,
     "difficulty": "novice",
     "length": 210,
     "top": 1186,
     "bottom": 1149,
-    "lit": false
-   },
-   {
-    "name": "Proga 5",
-    "difficulty": "easy",
-    "length": 172,
-    "top": 2228,
-    "bottom": 2204,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 167,
-    "top": 1149,
-    "bottom": 1142,
-    "lit": false
-   },
-   {
-    "name": "Pista 9a - Variante Turistica Alta",
-    "difficulty": "advanced",
-    "length": 126,
-    "top": 1628,
-    "bottom": 1595,
-    "lit": false
-   },
-   {
-    "name": "Proga 1",
-    "difficulty": "intermediate",
-    "length": 121,
-    "top": 1894,
-    "bottom": 1865,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "freeride",
-    "length": 113,
-    "top": 1073,
-    "bottom": 1065,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 112,
-    "top": 2226,
-    "bottom": 2220,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 102,
-    "top": 1148,
-    "bottom": 1148,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "freeride",
-    "length": 80,
-    "top": 982,
-    "bottom": 980,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "freeride",
-    "length": 57,
-    "top": 1366,
-    "bottom": 1343,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 54,
-    "top": 1150,
-    "bottom": 1149,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "freeride",
-    "length": 51,
-    "top": 1611,
-    "bottom": 1594,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 49,
-    "top": 1852,
-    "bottom": 1844,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 46,
-    "top": 1460,
-    "bottom": 1450,
-    "lit": false
-   },
-   {
-    "name": "Proga 1/3",
-    "difficulty": "intermediate",
-    "length": 43,
-    "top": 1907,
-    "bottom": 1894,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "advanced",
-    "length": 41,
-    "top": 1448,
-    "bottom": 1436,
     "lit": false
    }
   ],
@@ -1451,6 +1070,32 @@
     "name": "Lopa / Monte Leupa",
     "altitude": 2403
    }
+  ],
+  "difficultyKm": [
+   [
+    "novice",
+    0.44
+   ],
+   [
+    "easy",
+    2.35
+   ],
+   [
+    "intermediate",
+    5.71
+   ],
+   [
+    "advanced",
+    1.65
+   ],
+   [
+    "freeride",
+    8.33
+   ]
+  ],
+  "range_m": [
+   980,
+   2223
   ]
  },
  "krvavec": {
@@ -1462,14 +1107,16 @@
   "pistes": [
    {
     "name": "Vrh Krvavca - Gradišče - Tiha dolina",
+    "code": null,
     "difficulty": "easy",
-    "length": 1344,
+    "length": 1524,
     "top": 1848,
-    "bottom": 1600,
+    "bottom": 1593,
     "lit": false
    },
    {
     "name": "Dom - Kriška planina",
+    "code": null,
     "difficulty": "easy",
     "length": 1062,
     "top": 1693,
@@ -1478,6 +1125,7 @@
    },
    {
     "name": "Panorama",
+    "code": null,
     "difficulty": "intermediate",
     "length": 819,
     "top": 1590,
@@ -1485,7 +1133,17 @@
     "lit": false
    },
    {
+    "name": "Poligon Triglav: FIS race course",
+    "code": null,
+    "difficulty": "intermediate",
+    "length": 808,
+    "top": 1834,
+    "bottom": 1590,
+    "lit": false
+   },
+   {
     "name": "Otroška",
+    "code": null,
     "difficulty": "easy",
     "length": 801,
     "top": 1590,
@@ -1494,6 +1152,7 @@
    },
    {
     "name": "Njivice 1",
+    "code": null,
     "difficulty": "advanced",
     "length": 751,
     "top": 1835,
@@ -1502,6 +1161,7 @@
    },
    {
     "name": "Dom - Gospinca (freeride)",
+    "code": null,
     "difficulty": "freeride",
     "length": 741,
     "top": 1690,
@@ -1510,6 +1170,7 @@
    },
    {
     "name": "Hanek",
+    "code": null,
     "difficulty": "intermediate",
     "length": 738,
     "top": 1693,
@@ -1518,6 +1179,7 @@
    },
    {
     "name": "Kržišče 1",
+    "code": null,
     "difficulty": "easy",
     "length": 714,
     "top": 1640,
@@ -1526,6 +1188,7 @@
    },
    {
     "name": "Zvoh",
+    "code": null,
     "difficulty": "intermediate",
     "length": 655,
     "top": 1962,
@@ -1533,15 +1196,26 @@
     "lit": false
    },
    {
+    "name": "Vrh Krvavca - plato - Tiha dolina",
+    "code": null,
+    "difficulty": "intermediate",
+    "length": 644,
+    "top": 1841,
+    "bottom": 1688,
+    "lit": false
+   },
+   {
     "name": "Njivice 2",
+    "code": null,
     "difficulty": "advanced",
-    "length": 645,
+    "length": 644,
     "top": 1834,
     "bottom": 1601,
     "lit": false
    },
    {
     "name": "Kržišče 2",
+    "code": null,
     "difficulty": "intermediate",
     "length": 625,
     "top": 1640,
@@ -1550,6 +1224,7 @@
    },
    {
     "name": "neteptani Zvoh (freeride)",
+    "code": null,
     "difficulty": "freeride",
     "length": 615,
     "top": 1962,
@@ -1558,6 +1233,7 @@
    },
    {
     "name": "Ror",
+    "code": null,
     "difficulty": "intermediate",
     "length": 538,
     "top": 1598,
@@ -1566,6 +1242,7 @@
    },
    {
     "name": "Njivice - Gradišče",
+    "code": null,
     "difficulty": "intermediate",
     "length": 538,
     "top": 1829,
@@ -1574,6 +1251,7 @@
    },
    {
     "name": "Gradišče - Tiha dolina (odcep)",
+    "code": null,
     "difficulty": "intermediate",
     "length": 531,
     "top": 1713,
@@ -1581,15 +1259,8 @@
     "lit": false
    },
    {
-    "name": "Vrh Krvavca - plato - Tiha dolina",
-    "difficulty": "intermediate",
-    "length": 526,
-    "top": 1841,
-    "bottom": 1705,
-    "lit": false
-   },
-   {
     "name": "Gradišče - Tiha dolina",
+    "code": null,
     "difficulty": "intermediate",
     "length": 508,
     "top": 1713,
@@ -1597,15 +1268,8 @@
     "lit": false
    },
    {
-    "name": "Poligon Triglav: FIS race course",
-    "difficulty": "intermediate",
-    "length": 506,
-    "top": 1742,
-    "bottom": 1590,
-    "lit": false
-   },
-   {
     "name": "INTERSPORT proga",
+    "code": null,
     "difficulty": null,
     "length": 463,
     "top": 1705,
@@ -1614,6 +1278,7 @@
    },
    {
     "name": "Proga Jureta Koširja",
+    "code": null,
     "difficulty": "intermediate",
     "length": 451,
     "top": 1742,
@@ -1622,6 +1287,7 @@
    },
    {
     "name": "Dom - Tiha dolina",
+    "code": null,
     "difficulty": "intermediate",
     "length": 407,
     "top": 1692,
@@ -1629,115 +1295,12 @@
     "lit": false
    },
    {
-    "name": "INTERSPORT proga",
-    "difficulty": null,
-    "length": 372,
-    "top": 1705,
-    "bottom": 1590,
-    "lit": false
-   },
-   {
     "name": "Luža za začetnike",
+    "code": null,
     "difficulty": "novice",
     "length": 310,
     "top": 1530,
     "bottom": 1487,
-    "lit": false
-   },
-   {
-    "name": "Poligon Triglav: FIS race course",
-    "difficulty": "intermediate",
-    "length": 302,
-    "top": 1834,
-    "bottom": 1742,
-    "lit": false
-   },
-   {
-    "name": "Vrh Krvavca - Gradišče - Tiha dolina",
-    "difficulty": "easy",
-    "length": 179,
-    "top": 1600,
-    "bottom": 1593,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": null,
-    "length": 147,
-    "top": 1591,
-    "bottom": 1577,
-    "lit": false
-   },
-   {
-    "name": "Vrh Krvavca - plato - Tiha dolina",
-    "difficulty": "intermediate",
-    "length": 118,
-    "top": 1705,
-    "bottom": 1688,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 116,
-    "top": 1481,
-    "bottom": 1479,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": null,
-    "length": 69,
-    "top": 1592,
-    "bottom": 1590,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "novice",
-    "length": 67,
-    "top": 1507,
-    "bottom": 1498,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 61,
-    "top": 1479,
-    "bottom": 1476,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 58,
-    "top": 1479,
-    "bottom": 1479,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 50,
-    "top": 1593,
-    "bottom": 1592,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 48,
-    "top": 1482,
-    "bottom": 1482,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 43,
-    "top": 1482,
-    "bottom": 1479,
     "lit": false
    }
   ],
@@ -1894,6 +1457,36 @@
     "name": "Gradišče",
     "altitude": 1695
    }
+  ],
+  "difficultyKm": [
+   [
+    "novice",
+    0.38
+   ],
+   [
+    "easy",
+    4.51
+   ],
+   [
+    "intermediate",
+    7.27
+   ],
+   [
+    "advanced",
+    1.4
+   ],
+   [
+    "freeride",
+    1.36
+   ],
+   [
+    null,
+    1.08
+   ]
+  ],
+  "range_m": [
+   1476,
+   1962
   ]
  },
  "pokljuka-visevnik": {
@@ -1905,6 +1498,7 @@
   "pistes": [
    {
     "name": null,
+    "code": "A",
     "difficulty": "intermediate",
     "length": 452,
     "top": 1564,
@@ -1913,6 +1507,7 @@
    },
    {
     "name": null,
+    "code": "B",
     "difficulty": "easy",
     "length": 347,
     "top": 1454,
@@ -1921,18 +1516,11 @@
    },
    {
     "name": null,
+    "code": "C",
     "difficulty": "easy",
     "length": 315,
     "top": 1431,
     "bottom": 1390,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 188,
-    "top": 1390,
-    "bottom": 1370,
     "lit": false
    }
   ],
@@ -1967,6 +1555,20 @@
     "name": "Stari Lom",
     "altitude": 1469
    }
+  ],
+  "difficultyKm": [
+   [
+    "easy",
+    0.85
+   ],
+   [
+    "intermediate",
+    0.45
+   ]
+  ],
+  "range_m": [
+   1370,
+   1564
   ]
  },
  "cerkno": {
@@ -1978,6 +1580,7 @@
   "pistes": [
    {
     "name": "Počivalo",
+    "code": null,
     "difficulty": "easy",
     "length": 1477,
     "top": 1221,
@@ -1986,6 +1589,7 @@
    },
    {
     "name": "Davča",
+    "code": null,
     "difficulty": "intermediate",
     "length": 1308,
     "top": 1273,
@@ -1994,14 +1598,16 @@
    },
    {
     "name": "Lom",
+    "code": null,
     "difficulty": "intermediate",
-    "length": 1105,
+    "length": 1154,
     "top": 1290,
-    "bottom": 1018,
+    "bottom": 1014,
     "lit": false
    },
    {
     "name": "Grič",
+    "code": null,
     "difficulty": "novice",
     "length": 1026,
     "top": 1281,
@@ -2010,6 +1616,7 @@
    },
    {
     "name": "Brdo",
+    "code": null,
     "difficulty": "easy",
     "length": 1019,
     "top": 1183,
@@ -2017,91 +1624,12 @@
     "lit": false
    },
    {
-    "name": "Brdo",
-    "difficulty": "intermediate",
-    "length": 823,
-    "top": 1163,
-    "bottom": 959,
-    "lit": false
-   },
-   {
-    "name": "Lom",
-    "difficulty": "easy",
-    "length": 818,
-    "top": 1290,
-    "bottom": 1127,
-    "lit": false
-   },
-   {
     "name": "Dolina",
+    "code": null,
     "difficulty": "intermediate",
     "length": 338,
     "top": 1284,
     "bottom": 1211,
-    "lit": false
-   },
-   {
-    "name": "Dolina",
-    "difficulty": "intermediate",
-    "length": 323,
-    "top": 1284,
-    "bottom": 1213,
-    "lit": false
-   },
-   {
-    "name": "Brdo",
-    "difficulty": "easy",
-    "length": 322,
-    "top": 1207,
-    "bottom": 1158,
-    "lit": false
-   },
-   {
-    "name": "Lom",
-    "difficulty": "intermediate",
-    "length": 309,
-    "top": 1212,
-    "bottom": 1127,
-    "lit": false
-   },
-   {
-    "name": "Gozd",
-    "difficulty": "advanced",
-    "length": 299,
-    "top": 1178,
-    "bottom": 1076,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "novice",
-    "length": 85,
-    "top": 1179,
-    "bottom": 1169,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "novice",
-    "length": 83,
-    "top": 1283,
-    "bottom": 1279,
-    "lit": false
-   },
-   {
-    "name": "Grič",
-    "difficulty": "novice",
-    "length": 65,
-    "top": 1276,
-    "bottom": 1269,
-    "lit": false
-   },
-   {
-    "name": "Lom",
-    "difficulty": "easy",
-    "length": 49,
-    "top": 1018,
-    "bottom": 1014,
     "lit": false
    }
   ],
@@ -2198,6 +1726,24 @@
     "name": "Jastrenk",
     "altitude": 1052
    }
+  ],
+  "difficultyKm": [
+   [
+    "novice",
+    1.29
+   ],
+   [
+    "easy",
+    3.71
+   ],
+   [
+    "intermediate",
+    4.3
+   ]
+  ],
+  "range_m": [
+   946,
+   1290
   ]
  },
  "golte": {
@@ -2209,6 +1755,7 @@
   "pistes": [
    {
     "name": null,
+    "code": "A",
     "difficulty": "intermediate",
     "length": 1115,
     "top": 1549,
@@ -2217,6 +1764,7 @@
    },
    {
     "name": null,
+    "code": "B",
     "difficulty": "easy",
     "length": 857,
     "top": 1567,
@@ -2225,6 +1773,7 @@
    },
    {
     "name": null,
+    "code": "C",
     "difficulty": "easy",
     "length": 722,
     "top": 1567,
@@ -2233,6 +1782,16 @@
    },
    {
     "name": null,
+    "code": "D",
+    "difficulty": "intermediate",
+    "length": 642,
+    "top": 1572,
+    "bottom": 1402,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "E",
     "difficulty": "intermediate",
     "length": 607,
     "top": 1567,
@@ -2241,6 +1800,7 @@
    },
    {
     "name": null,
+    "code": "F",
     "difficulty": "advanced",
     "length": 530,
     "top": 1557,
@@ -2249,6 +1809,7 @@
    },
    {
     "name": null,
+    "code": "G",
     "difficulty": "intermediate",
     "length": 499,
     "top": 1573,
@@ -2257,6 +1818,7 @@
    },
    {
     "name": null,
+    "code": "H",
     "difficulty": "intermediate",
     "length": 490,
     "top": 1450,
@@ -2265,6 +1827,7 @@
    },
    {
     "name": null,
+    "code": "I",
     "difficulty": "easy",
     "length": 441,
     "top": 1543,
@@ -2273,22 +1836,25 @@
    },
    {
     "name": null,
-    "difficulty": "intermediate",
-    "length": 378,
-    "top": 1525,
-    "bottom": 1402,
-    "lit": false
-   },
-   {
-    "name": null,
+    "code": "J",
     "difficulty": "easy",
-    "length": 366,
-    "top": 1421,
-    "bottom": 1406,
+    "length": 389,
+    "top": 1567,
+    "bottom": 1502,
     "lit": false
    },
    {
     "name": null,
+    "code": "K",
+    "difficulty": "easy",
+    "length": 378,
+    "top": 1532,
+    "bottom": 1466,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "L",
     "difficulty": "easy",
     "length": 352,
     "top": 1572,
@@ -2297,6 +1863,7 @@
    },
    {
     "name": null,
+    "code": "M",
     "difficulty": "easy",
     "length": 341,
     "top": 1511,
@@ -2305,14 +1872,7 @@
    },
    {
     "name": null,
-    "difficulty": "easy",
-    "length": 339,
-    "top": 1566,
-    "bottom": 1502,
-    "lit": false
-   },
-   {
-    "name": null,
+    "code": "N",
     "difficulty": "intermediate",
     "length": 281,
     "top": 1555,
@@ -2321,6 +1881,7 @@
    },
    {
     "name": null,
+    "code": "O",
     "difficulty": "easy",
     "length": 281,
     "top": 1430,
@@ -2329,22 +1890,25 @@
    },
    {
     "name": null,
+    "code": "P",
     "difficulty": "easy",
-    "length": 264,
+    "length": 265,
     "top": 1434,
     "bottom": 1364,
     "lit": false
    },
    {
     "name": null,
+    "code": "Q",
     "difficulty": "easy",
-    "length": 226,
-    "top": 1532,
-    "bottom": 1494,
+    "length": 242,
+    "top": 1466,
+    "bottom": 1420,
     "lit": false
    },
    {
     "name": null,
+    "code": "R",
     "difficulty": "easy",
     "length": 220,
     "top": 1532,
@@ -2353,6 +1917,7 @@
    },
    {
     "name": null,
+    "code": "S",
     "difficulty": "easy",
     "length": 215,
     "top": 1477,
@@ -2361,82 +1926,11 @@
    },
    {
     "name": null,
+    "code": "T",
     "difficulty": "easy",
-    "length": 204,
+    "length": 205,
     "top": 1523,
     "bottom": 1466,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 189,
-    "top": 1466,
-    "bottom": 1422,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 175,
-    "top": 1555,
-    "bottom": 1525,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 152,
-    "top": 1494,
-    "bottom": 1466,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 147,
-    "top": 1424,
-    "bottom": 1402,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 89,
-    "top": 1572,
-    "bottom": 1555,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 87,
-    "top": 1454,
-    "bottom": 1434,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 81,
-    "top": 1423,
-    "bottom": 1421,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 52,
-    "top": 1422,
-    "bottom": 1420,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 50,
-    "top": 1567,
-    "bottom": 1566,
     "lit": false
    }
   ],
@@ -2523,6 +2017,24 @@
     "name": "Konski vrh",
     "altitude": 1514
    }
+  ],
+  "difficultyKm": [
+   [
+    "easy",
+    5.61
+   ],
+   [
+    "intermediate",
+    3.71
+   ],
+   [
+    "advanced",
+    0.53
+   ]
+  ],
+  "range_m": [
+   1280,
+   1573
   ]
  },
  "celjska-koca": {
@@ -2573,7 +2085,9 @@
     "name": "Greček",
     "altitude": 681
    }
-  ]
+  ],
+  "difficultyKm": [],
+  "range_m": null
  },
  "vogel": {
   "municipality": "Bohinj",
@@ -2583,15 +2097,8 @@
   "lon": 13.832558,
   "pistes": [
    {
-    "name": null,
-    "difficulty": null,
-    "length": 1620,
-    "top": 1724,
-    "bottom": 1372,
-    "lit": false
-   },
-   {
     "name": "Orlove glave",
+    "code": null,
     "difficulty": "easy",
     "length": 1267,
     "top": 1666,
@@ -2599,15 +2106,17 @@
     "lit": false
    },
    {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 633,
-    "top": 1555,
-    "bottom": 1416,
+    "name": "Kratki plaz - obvoznica",
+    "code": null,
+    "difficulty": "easy",
+    "length": 871,
+    "top": 1722,
+    "bottom": 1609,
     "lit": false
    },
    {
     "name": "Storeč - obvoznica",
+    "code": null,
     "difficulty": "easy",
     "length": 572,
     "top": 1563,
@@ -2615,55 +2124,17 @@
     "lit": false
    },
    {
-    "name": null,
-    "difficulty": "easy",
-    "length": 542,
-    "top": 1748,
-    "bottom": 1680,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 503,
-    "top": 1416,
-    "bottom": 1359,
-    "lit": false
-   },
-   {
     "name": "Kratki plaz",
+    "code": null,
     "difficulty": "intermediate",
-    "length": 498,
-    "top": 1722,
+    "length": 526,
+    "top": 1730,
     "bottom": 1605,
     "lit": false
    },
    {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 496,
-    "top": 1724,
-    "bottom": 1555,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 449,
-    "top": 1644,
-    "bottom": 1555,
-    "lit": false
-   },
-   {
-    "name": "Kratki plaz - obvoznica",
-    "difficulty": "easy",
-    "length": 411,
-    "top": 1677,
-    "bottom": 1609,
-    "lit": false
-   },
-   {
     "name": "Storeč",
+    "code": null,
     "difficulty": "intermediate",
     "length": 383,
     "top": 1563,
@@ -2671,31 +2142,8 @@
     "lit": false
    },
    {
-    "name": null,
-    "difficulty": "easy",
-    "length": 370,
-    "top": 1671,
-    "bottom": 1609,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 350,
-    "top": 1722,
-    "bottom": 1680,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": null,
-    "length": 336,
-    "top": 1460,
-    "bottom": 1382,
-    "lit": false
-   },
-   {
     "name": "Konta",
+    "code": null,
     "difficulty": "intermediate",
     "length": 233,
     "top": 1677,
@@ -2703,55 +2151,8 @@
     "lit": false
    },
    {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 212,
-    "top": 1359,
-    "bottom": 1328,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 168,
-    "top": 1328,
-    "bottom": 1305,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 160,
-    "top": 1792,
-    "bottom": 1748,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 151,
-    "top": 1680,
-    "bottom": 1671,
-    "lit": false
-   },
-   {
-    "name": "Orlove glave",
-    "difficulty": "easy",
-    "length": 116,
-    "top": 1503,
-    "bottom": 1494,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 95,
-    "top": 1660,
-    "bottom": 1644,
-    "lit": false
-   },
-   {
     "name": "Otroški park",
+    "code": null,
     "difficulty": "novice",
     "length": 94,
     "top": 1529,
@@ -2760,34 +2161,38 @@
    },
    {
     "name": null,
+    "code": "A",
     "difficulty": "intermediate",
-    "length": 68,
+    "length": 1517,
+    "top": 1555,
+    "bottom": 1305,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "B",
+    "difficulty": "easy",
+    "length": 718,
+    "top": 1791,
+    "bottom": 1680,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "C",
+    "difficulty": "intermediate",
+    "length": 592,
     "top": 1748,
-    "bottom": 1732,
+    "bottom": 1555,
     "lit": false
    },
    {
     "name": null,
-    "difficulty": "easy",
-    "length": 65,
-    "top": 1662,
-    "bottom": 1661,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 61,
-    "top": 1664,
-    "bottom": 1661,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 54,
-    "top": 1666,
-    "bottom": 1662,
+    "code": "D",
+    "difficulty": "intermediate",
+    "length": 575,
+    "top": 1661,
+    "bottom": 1555,
     "lit": false
    }
   ],
@@ -2904,6 +2309,28 @@
     "name": "Vrh Dlani",
     "altitude": 1843
    }
+  ],
+  "difficultyKm": [
+   [
+    "novice",
+    0.09
+   ],
+   [
+    "easy",
+    4.17
+   ],
+   [
+    "intermediate",
+    3.82
+   ],
+   [
+    null,
+    1.96
+   ]
+  ],
+  "range_m": [
+   1305,
+   1792
   ]
  },
  "rogla": {
@@ -2915,6 +2342,7 @@
   "pistes": [
    {
     "name": "Jurgovo I",
+    "code": null,
     "difficulty": "intermediate",
     "length": 1403,
     "top": 1426,
@@ -2922,7 +2350,17 @@
     "lit": false
    },
    {
+    "name": "Planja",
+    "code": null,
+    "difficulty": "easy",
+    "length": 1368,
+    "top": 1490,
+    "bottom": 1337,
+    "lit": false
+   },
+   {
     "name": "Mašin žaga",
+    "code": null,
     "difficulty": "easy",
     "length": 1129,
     "top": 1508,
@@ -2931,6 +2369,7 @@
    },
    {
     "name": "Jurgovo III",
+    "code": null,
     "difficulty": "advanced",
     "length": 695,
     "top": 1415,
@@ -2939,14 +2378,16 @@
    },
    {
     "name": "Ostruščica 2",
+    "code": null,
     "difficulty": "intermediate",
-    "length": 631,
+    "length": 632,
     "top": 1480,
     "bottom": 1350,
     "lit": false
    },
    {
     "name": "Ostruščica 1",
+    "code": null,
     "difficulty": "intermediate",
     "length": 617,
     "top": 1480,
@@ -2954,31 +2395,8 @@
     "lit": false
    },
    {
-    "name": "Planja",
-    "difficulty": "easy",
-    "length": 591,
-    "top": 1385,
-    "bottom": 1337,
-    "lit": false
-   },
-   {
-    "name": "Planja",
-    "difficulty": "easy",
-    "length": 556,
-    "top": 1490,
-    "bottom": 1434,
-    "lit": false
-   },
-   {
-    "name": "Jurgovo I",
-    "difficulty": "advanced",
-    "length": 525,
-    "top": 1203,
-    "bottom": 1066,
-    "lit": false
-   },
-   {
     "name": "Košuta",
+    "code": null,
     "difficulty": "intermediate",
     "length": 520,
     "top": 1489,
@@ -2986,23 +2404,8 @@
     "lit": false
    },
    {
-    "name": "Planja",
-    "difficulty": "intermediate",
-    "length": 506,
-    "top": 1474,
-    "bottom": 1402,
-    "lit": false
-   },
-   {
-    "name": "Jurgovo III",
-    "difficulty": "advanced",
-    "length": 503,
-    "top": 1360,
-    "bottom": 1188,
-    "lit": false
-   },
-   {
     "name": "Ostruščica III",
+    "code": null,
     "difficulty": "intermediate",
     "length": 468,
     "top": 1480,
@@ -3010,83 +2413,12 @@
     "lit": false
    },
    {
-    "name": null,
-    "difficulty": "easy",
-    "length": 225,
-    "top": 1350,
-    "bottom": 1342,
-    "lit": false
-   },
-   {
     "name": "Uniorček",
+    "code": null,
     "difficulty": "novice",
     "length": 225,
     "top": 1484,
     "bottom": 1463,
-    "lit": false
-   },
-   {
-    "name": "Planja",
-    "difficulty": "intermediate",
-    "length": 221,
-    "top": 1434,
-    "bottom": 1385,
-    "lit": false
-   },
-   {
-    "name": "Uniorček",
-    "difficulty": "novice",
-    "length": 216,
-    "top": 1484,
-    "bottom": 1463,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 206,
-    "top": 1361,
-    "bottom": 1350,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 122,
-    "top": 1475,
-    "bottom": 1457,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 86,
-    "top": 1421,
-    "bottom": 1411,
-    "lit": false
-   },
-   {
-    "name": "Jurgovo I",
-    "difficulty": "intermediate",
-    "length": 70,
-    "top": 1422,
-    "bottom": 1410,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 54,
-    "top": 1425,
-    "bottom": 1415,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 43,
-    "top": 1372,
-    "bottom": 1371,
     "lit": false
    }
   ],
@@ -3243,6 +2575,28 @@
     "name": "Tratice",
     "altitude": 1276
    }
+  ],
+  "difficultyKm": [
+   [
+    "novice",
+    0.44
+   ],
+   [
+    "easy",
+    3.16
+   ],
+   [
+    "intermediate",
+    4.44
+   ],
+   [
+    "advanced",
+    1.72
+   ]
+  ],
+  "range_m": [
+   1066,
+   1510
   ]
  },
  "spanov-vrh": {
@@ -3254,6 +2608,7 @@
   "pistes": [
    {
     "name": "Španov vrh",
+    "code": null,
     "difficulty": "freeride",
     "length": 1649,
     "top": 1328,
@@ -3294,6 +2649,20 @@
     "name": "Triglavček",
     "altitude": 1136
    }
+  ],
+  "difficultyKm": [
+   [
+    "intermediate",
+    0.03
+   ],
+   [
+    "freeride",
+    1.65
+   ]
+  ],
+  "range_m": [
+   947,
+   1328
   ]
  },
  "kobla": {
@@ -3305,82 +2674,20 @@
   "pistes": [
    {
     "name": null,
-    "difficulty": "intermediate",
-    "length": 2499,
-    "top": 1463,
-    "bottom": 739,
-    "lit": false
-   },
-   {
-    "name": null,
+    "code": "A",
     "difficulty": "easy",
-    "length": 2376,
-    "top": 1474,
-    "bottom": 1133,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 991,
-    "top": 1044,
-    "bottom": 737,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 973,
-    "top": 739,
-    "bottom": 552,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 529,
+    "length": 1055,
     "top": 1133,
-    "bottom": 1045,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 526,
-    "top": 1045,
     "bottom": 1030,
     "lit": false
    },
    {
     "name": null,
-    "difficulty": "easy",
-    "length": 469,
-    "top": 634,
-    "bottom": 552,
-    "lit": false
-   },
-   {
-    "name": null,
+    "code": "B",
     "difficulty": "easy",
     "length": 409,
     "top": 604,
     "bottom": 541,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 228,
-    "top": 1195,
-    "bottom": 1141,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 144,
-    "top": 570,
-    "bottom": 554,
     "lit": false
    }
   ],
@@ -3417,6 +2724,16 @@
     "name": "Kobla",
     "altitude": 1494
    }
+  ],
+  "difficultyKm": [
+   [
+    "easy",
+    1.46
+   ]
+  ],
+  "range_m": [
+   541,
+   1133
   ]
  },
  "stari-vrh": {
@@ -3428,30 +2745,34 @@
   "pistes": [
    {
     "name": null,
+    "code": "A",
     "difficulty": "intermediate",
-    "length": 1805,
+    "length": 1804,
     "top": 1034,
     "bottom": 593,
     "lit": true
    },
    {
     "name": null,
+    "code": "B",
     "difficulty": "intermediate",
-    "length": 1681,
+    "length": 1682,
     "top": 1034,
     "bottom": 636,
-    "lit": false
+    "lit": true
    },
    {
     "name": null,
+    "code": "C",
     "difficulty": "intermediate",
     "length": 1101,
     "top": 1183,
     "bottom": 874,
-    "lit": false
+    "lit": true
    },
    {
     "name": null,
+    "code": "D",
     "difficulty": "advanced",
     "length": 732,
     "top": 1183,
@@ -3460,14 +2781,16 @@
    },
    {
     "name": null,
+    "code": "E",
     "difficulty": "intermediate",
     "length": 675,
     "top": 946,
     "bottom": 824,
-    "lit": false
+    "lit": true
    },
    {
     "name": null,
+    "code": "F",
     "difficulty": "easy",
     "length": 675,
     "top": 1034,
@@ -3476,6 +2799,7 @@
    },
    {
     "name": null,
+    "code": "G",
     "difficulty": "intermediate",
     "length": 398,
     "top": 707,
@@ -3546,6 +2870,24 @@
     "name": "Kucelj",
     "altitude": 812
    }
+  ],
+  "difficultyKm": [
+   [
+    "easy",
+    0.68
+   ],
+   [
+    "intermediate",
+    5.69
+   ],
+   [
+    "advanced",
+    0.73
+   ]
+  ],
+  "range_m": [
+   593,
+   1183
   ]
  },
  "velika-planina": {
@@ -3557,6 +2899,7 @@
   "pistes": [
    {
     "name": null,
+    "code": "A",
     "difficulty": "intermediate",
     "length": 1231,
     "top": 1664,
@@ -3565,6 +2908,7 @@
    },
    {
     "name": null,
+    "code": "B",
     "difficulty": "easy",
     "length": 505,
     "top": 1460,
@@ -3573,6 +2917,7 @@
    },
    {
     "name": null,
+    "code": "C",
     "difficulty": "advanced",
     "length": 440,
     "top": 1559,
@@ -3581,26 +2926,11 @@
    },
    {
     "name": null,
+    "code": "D",
     "difficulty": "intermediate",
     "length": 307,
     "top": 1619,
     "bottom": 1559,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 152,
-    "top": 1611,
-    "bottom": 1573,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 126,
-    "top": 1417,
-    "bottom": 1408,
     "lit": false
    }
   ],
@@ -3667,6 +2997,24 @@
     "name": "Zeleni rob",
     "altitude": 1621
    }
+  ],
+  "difficultyKm": [
+   [
+    "easy",
+    0.63
+   ],
+   [
+    "intermediate",
+    1.69
+   ],
+   [
+    "advanced",
+    0.44
+   ]
+  ],
+  "range_m": [
+   1408,
+   1664
   ]
  },
  "gace": {
@@ -3678,6 +3026,7 @@
   "pistes": [
    {
     "name": null,
+    "code": "A",
     "difficulty": "intermediate",
     "length": 1273,
     "top": 800,
@@ -3686,6 +3035,7 @@
    },
    {
     "name": null,
+    "code": "B",
     "difficulty": "intermediate",
     "length": 1160,
     "top": 941,
@@ -3694,6 +3044,16 @@
    },
    {
     "name": null,
+    "code": "C",
+    "difficulty": "easy",
+    "length": 757,
+    "top": 827,
+    "bottom": 679,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "D",
     "difficulty": "easy",
     "length": 626,
     "top": 965,
@@ -3702,6 +3062,7 @@
    },
    {
     "name": null,
+    "code": "E",
     "difficulty": "intermediate",
     "length": 595,
     "top": 948,
@@ -3710,14 +3071,7 @@
    },
    {
     "name": null,
-    "difficulty": "easy",
-    "length": 577,
-    "top": 827,
-    "bottom": 716,
-    "lit": false
-   },
-   {
-    "name": null,
+    "code": "F",
     "difficulty": "intermediate",
     "length": 489,
     "top": 965,
@@ -3726,6 +3080,7 @@
    },
    {
     "name": null,
+    "code": "G",
     "difficulty": "intermediate",
     "length": 322,
     "top": 965,
@@ -3734,6 +3089,7 @@
    },
    {
     "name": null,
+    "code": "H",
     "difficulty": "intermediate",
     "length": 308,
     "top": 953,
@@ -3742,34 +3098,20 @@
    },
    {
     "name": null,
-    "difficulty": "novice",
-    "length": 211,
-    "top": 742,
-    "bottom": 716,
-    "lit": false
-   },
-   {
-    "name": null,
+    "code": "I",
     "difficulty": "easy",
-    "length": 180,
-    "top": 716,
-    "bottom": 679,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 153,
-    "top": 926,
+    "length": 271,
+    "top": 948,
     "bottom": 902,
     "lit": false
    },
    {
     "name": null,
-    "difficulty": "easy",
-    "length": 118,
-    "top": 948,
-    "bottom": 926,
+    "code": "J",
+    "difficulty": "novice",
+    "length": 211,
+    "top": 742,
+    "bottom": 716,
     "lit": false
    }
   ],
@@ -3834,6 +3176,24 @@
     "name": "Pogorelec",
     "altitude": 866
    }
+  ],
+  "difficultyKm": [
+   [
+    "novice",
+    0.21
+   ],
+   [
+    "easy",
+    1.65
+   ],
+   [
+    "intermediate",
+    4.15
+   ]
+  ],
+  "range_m": [
+   436,
+   965
   ]
  },
  "mariborsko-pohorje": {
@@ -3844,7 +3204,17 @@
   "lon": 15.547468,
   "pistes": [
    {
+    "name": "Pisker",
+    "code": null,
+    "difficulty": "intermediate",
+    "length": 2139,
+    "top": 1253,
+    "bottom": 927,
+    "lit": false
+   },
+   {
     "name": "Turistična",
+    "code": null,
     "difficulty": "easy",
     "length": 2002,
     "top": 1041,
@@ -3852,39 +3222,8 @@
     "lit": true
    },
    {
-    "name": "Pisker",
-    "difficulty": "intermediate",
-    "length": 1803,
-    "top": 1290,
-    "bottom": 927,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 1651,
-    "top": 1081,
-    "bottom": 968,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 1616,
-    "top": 570,
-    "bottom": 324,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "advanced",
-    "length": 1325,
-    "top": 1042,
-    "bottom": 608,
-    "lit": false
-   },
-   {
     "name": "Miranova",
+    "code": null,
     "difficulty": "intermediate",
     "length": 1290,
     "top": 910,
@@ -3892,15 +3231,8 @@
     "lit": false
    },
    {
-    "name": null,
-    "difficulty": "easy",
-    "length": 1191,
-    "top": 1147,
-    "bottom": 1026,
-    "lit": false
-   },
-   {
     "name": "Mariborski slalom",
+    "code": null,
     "difficulty": "intermediate",
     "length": 1129,
     "top": 894,
@@ -3909,6 +3241,7 @@
    },
    {
     "name": "Ruški smuk",
+    "code": null,
     "difficulty": "intermediate",
     "length": 959,
     "top": 1174,
@@ -3917,6 +3250,7 @@
    },
    {
     "name": "Marinova",
+    "code": null,
     "difficulty": "intermediate",
     "length": 923,
     "top": 1150,
@@ -3924,31 +3258,8 @@
     "lit": false
    },
    {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 871,
-    "top": 1042,
-    "bottom": 788,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 846,
-    "top": 1094,
-    "bottom": 1043,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 795,
-    "top": 1133,
-    "bottom": 1102,
-    "lit": false
-   },
-   {
     "name": "Partizanovo",
+    "code": null,
     "difficulty": "intermediate",
     "length": 788,
     "top": 1144,
@@ -3956,39 +3267,8 @@
     "lit": false
    },
    {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 750,
-    "top": 571,
-    "bottom": 336,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 739,
-    "top": 1040,
-    "bottom": 990,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 723,
-    "top": 1122,
-    "bottom": 1040,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 686,
-    "top": 1066,
-    "bottom": 996,
-    "lit": false
-   },
-   {
     "name": "Cojzarica",
+    "code": null,
     "difficulty": "intermediate",
     "length": 668,
     "top": 1259,
@@ -3996,15 +3276,8 @@
     "lit": false
    },
    {
-    "name": null,
-    "difficulty": "advanced",
-    "length": 634,
-    "top": 608,
-    "bottom": 531,
-    "lit": false
-   },
-   {
     "name": "Markova",
+    "code": null,
     "difficulty": "advanced",
     "length": 562,
     "top": 1140,
@@ -4013,6 +3286,7 @@
    },
    {
     "name": "Šolska proga",
+    "code": null,
     "difficulty": "novice",
     "length": 559,
     "top": 1239,
@@ -4020,7 +3294,125 @@
     "lit": false
    },
    {
+    "name": "Žigart",
+    "code": null,
+    "difficulty": "easy",
+    "length": 402,
+    "top": 1317,
+    "bottom": 1257,
+    "lit": false
+   },
+   {
+    "name": "Cojzerica",
+    "code": null,
+    "difficulty": "intermediate",
+    "length": 116,
+    "top": 1256,
+    "bottom": 1243,
+    "lit": false
+   },
+   {
     "name": null,
+    "code": "A",
+    "difficulty": "easy",
+    "length": 2050,
+    "top": 1144,
+    "bottom": 969,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "B",
+    "difficulty": "advanced",
+    "length": 1977,
+    "top": 1042,
+    "bottom": 526,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "C",
+    "difficulty": "easy",
+    "length": 1616,
+    "top": 570,
+    "bottom": 324,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "D",
+    "difficulty": "easy",
+    "length": 1191,
+    "top": 1147,
+    "bottom": 1026,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "E",
+    "difficulty": "easy",
+    "length": 1111,
+    "top": 1094,
+    "bottom": 1026,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "F",
+    "difficulty": "intermediate",
+    "length": 871,
+    "top": 1042,
+    "bottom": 788,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "G",
+    "difficulty": "easy",
+    "length": 795,
+    "top": 1133,
+    "bottom": 1102,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "H",
+    "difficulty": "intermediate",
+    "length": 750,
+    "top": 571,
+    "bottom": 336,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "I",
+    "difficulty": "easy",
+    "length": 739,
+    "top": 1040,
+    "bottom": 990,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "J",
+    "difficulty": "easy",
+    "length": 723,
+    "top": 1122,
+    "bottom": 1040,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "K",
+    "difficulty": "easy",
+    "length": 686,
+    "top": 1066,
+    "bottom": 996,
+    "lit": false
+   },
+   {
+    "name": null,
+    "code": "L",
     "difficulty": "easy",
     "length": 511,
     "top": 1193,
@@ -4029,6 +3421,7 @@
    },
    {
     "name": null,
+    "code": "M",
     "difficulty": "easy",
     "length": 454,
     "top": 975,
@@ -4037,6 +3430,7 @@
    },
    {
     "name": null,
+    "code": "N",
     "difficulty": "easy",
     "length": 431,
     "top": 1317,
@@ -4045,6 +3439,7 @@
    },
    {
     "name": null,
+    "code": "O",
     "difficulty": "easy",
     "length": 430,
     "top": 916,
@@ -4053,6 +3448,7 @@
    },
    {
     "name": null,
+    "code": "P",
     "difficulty": "intermediate",
     "length": 426,
     "top": 1245,
@@ -4061,6 +3457,7 @@
    },
    {
     "name": null,
+    "code": "Q",
     "difficulty": "easy",
     "length": 418,
     "top": 1239,
@@ -4068,15 +3465,8 @@
     "lit": false
    },
    {
-    "name": "Žigart",
-    "difficulty": "easy",
-    "length": 401,
-    "top": 1317,
-    "bottom": 1257,
-    "lit": false
-   },
-   {
     "name": null,
+    "code": "R",
     "difficulty": "easy",
     "length": 381,
     "top": 1102,
@@ -4084,15 +3474,8 @@
     "lit": false
    },
    {
-    "name": "Pisker",
-    "difficulty": "intermediate",
-    "length": 335,
-    "top": 1290,
-    "bottom": 1253,
-    "lit": false
-   },
-   {
     "name": null,
+    "code": "S",
     "difficulty": "easy",
     "length": 331,
     "top": 1081,
@@ -4101,14 +3484,7 @@
    },
    {
     "name": null,
-    "difficulty": "easy",
-    "length": 324,
-    "top": 990,
-    "bottom": 975,
-    "lit": false
-   },
-   {
-    "name": null,
+    "code": "T",
     "difficulty": "easy",
     "length": 319,
     "top": 349,
@@ -4117,154 +3493,20 @@
    },
    {
     "name": null,
+    "code": "U",
     "difficulty": "easy",
-    "length": 294,
+    "length": 295,
     "top": 1145,
     "bottom": 1123,
     "lit": false
    },
    {
     "name": null,
-    "difficulty": "easy",
-    "length": 265,
-    "top": 1043,
-    "bottom": 1026,
-    "lit": false
-   },
-   {
-    "name": null,
+    "code": "V",
     "difficulty": "easy",
     "length": 213,
     "top": 968,
     "bottom": 940,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "advanced",
-    "length": 212,
-    "top": 975,
-    "bottom": 962,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "advanced",
-    "length": 180,
-    "top": 990,
-    "bottom": 907,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 179,
-    "top": 1144,
-    "bottom": 1115,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 173,
-    "top": 1064,
-    "bottom": 1055,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 169,
-    "top": 1115,
-    "bottom": 1082,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 128,
-    "top": 1145,
-    "bottom": 1144,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 110,
-    "top": 996,
-    "bottom": 968,
-    "lit": false
-   },
-   {
-    "name": "Cojzerica",
-    "difficulty": "intermediate",
-    "length": 101,
-    "top": 1258,
-    "bottom": 1243,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 98,
-    "top": 1144,
-    "bottom": 1136,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "advanced",
-    "length": 96,
-    "top": 968,
-    "bottom": 962,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "advanced",
-    "length": 96,
-    "top": 1150,
-    "bottom": 1140,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 87,
-    "top": 1150,
-    "bottom": 1145,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 82,
-    "top": 894,
-    "bottom": 885,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 72,
-    "top": 579,
-    "bottom": 570,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 65,
-    "top": 1145,
-    "bottom": 1144,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 58,
-    "top": 1016,
-    "bottom": 1012,
     "lit": false
    }
   ],
@@ -4451,6 +3693,28 @@
     "name": "Mariborski razglednik (Cigelnica)",
     "altitude": 1146
    }
+  ],
+  "difficultyKm": [
+   [
+    "novice",
+    0.56
+   ],
+   [
+    "easy",
+    16.41
+   ],
+   [
+    "intermediate",
+    10.09
+   ],
+   [
+    "advanced",
+    3.12
+   ]
+  ],
+  "range_m": [
+   323,
+   1317
   ]
  },
  "soriska-planina": {
@@ -4462,6 +3726,7 @@
   "pistes": [
    {
     "name": null,
+    "code": "A",
     "difficulty": "intermediate",
     "length": 965,
     "top": 1526,
@@ -4470,6 +3735,7 @@
    },
    {
     "name": null,
+    "code": "B",
     "difficulty": "easy",
     "length": 963,
     "top": 1417,
@@ -4478,6 +3744,7 @@
    },
    {
     "name": null,
+    "code": "C",
     "difficulty": "intermediate",
     "length": 853,
     "top": 1525,
@@ -4486,6 +3753,7 @@
    },
    {
     "name": null,
+    "code": "D",
     "difficulty": "intermediate",
     "length": 764,
     "top": 1522,
@@ -4494,6 +3762,7 @@
    },
    {
     "name": null,
+    "code": "E",
     "difficulty": "intermediate",
     "length": 664,
     "top": 1525,
@@ -4502,6 +3771,7 @@
    },
    {
     "name": null,
+    "code": "F",
     "difficulty": "intermediate",
     "length": 564,
     "top": 1474,
@@ -4510,6 +3780,7 @@
    },
    {
     "name": null,
+    "code": "G",
     "difficulty": "intermediate",
     "length": 383,
     "top": 1522,
@@ -4518,26 +3789,11 @@
    },
    {
     "name": null,
+    "code": "H",
     "difficulty": "novice",
     "length": 223,
     "top": 1312,
     "bottom": 1288,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 111,
-    "top": 1526,
-    "bottom": 1493,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 68,
-    "top": 1288,
-    "bottom": 1287,
     "lit": false
    }
   ],
@@ -4614,6 +3870,24 @@
     "name": "Lajnar",
     "altitude": 1549
    }
+  ],
+  "difficultyKm": [
+   [
+    "novice",
+    0.22
+   ],
+   [
+    "easy",
+    1.03
+   ],
+   [
+    "intermediate",
+    4.3
+   ]
+  ],
+  "range_m": [
+   1283,
+   1526
   ]
  },
  "straza-bled": {
@@ -4625,42 +3899,20 @@
   "pistes": [
    {
     "name": null,
+    "code": "A",
     "difficulty": "intermediate",
-    "length": 325,
-    "top": 565,
+    "length": 532,
+    "top": 591,
     "bottom": 504,
     "lit": true
    },
    {
     "name": null,
+    "code": "B",
     "difficulty": "easy",
     "length": 291,
     "top": 635,
     "bottom": 591,
-    "lit": true
-   },
-   {
-    "name": null,
-    "difficulty": "advanced",
-    "length": 194,
-    "top": 568,
-    "bottom": 504,
-    "lit": false
-   },
-   {
-    "name": null,
-    "difficulty": "easy",
-    "length": 157,
-    "top": 601,
-    "bottom": 580,
-    "lit": true
-   },
-   {
-    "name": null,
-    "difficulty": "intermediate",
-    "length": 157,
-    "top": 591,
-    "bottom": 572,
     "lit": true
    }
   ],
@@ -4699,6 +3951,24 @@
     "name": "Kozarca",
     "altitude": 557
    }
+  ],
+  "difficultyKm": [
+   [
+    "easy",
+    0.48
+   ],
+   [
+    "intermediate",
+    0.53
+   ],
+   [
+    "advanced",
+    0.19
+   ]
+  ],
+  "range_m": [
+   504,
+   635
   ]
  }
 }

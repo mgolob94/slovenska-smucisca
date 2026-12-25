@@ -49,13 +49,13 @@ export const rangeName = (locale: Locale, range: string) => (locale === "en" ? R
 export const VIEWER = {
   sl: {
     all: "Slovenska smučišča", resort: "Smučišče", map: "3D zemljevid", satellite: "Satelit", trees: "Drevesa", pistes: "Proge",
-    to: "do", mapped: "km vrisanih prog", lifts: "naprav", piste: "Proga", pick: "Izberi progo za spust.",
+    to: "do", mapped: "km vrisanih prog", lifts: "naprav", unnamed: "Neimenovana proga", pick: "Izberi progo za spust. Ime ali črka je tudi na zemljevidu.",
     none: "Za to smučišče v OpenStreetMap ni vrisanih prog.", loading: "Nalagam teren …", failed: "Terena ni bilo mogoče naložiti.",
     retry: "Poskusi znova", end: "Končaj", terrain: "Teren", via: "prek", credits: "Proge, žičnice", satelliteCredit: "Satelit",
   },
   en: {
     all: "Ski resorts in Slovenia", resort: "Ski resort", map: "3D map", satellite: "Satellite", trees: "Trees", pistes: "Pistes",
-    to: "to", mapped: "km of mapped pistes", lifts: "lifts", piste: "Piste", pick: "Pick a piste to ride down.",
+    to: "to", mapped: "km of mapped pistes", lifts: "lifts", unnamed: "Unnamed piste", pick: "Pick a piste to ride down. Its name or letter is also on the map.",
     none: "OpenStreetMap has no pistes for this resort.", loading: "Loading terrain…", failed: "The terrain could not be loaded.",
     retry: "Try again", end: "Stop", terrain: "Terrain", via: "via", credits: "Pistes, lifts", satelliteCredit: "Satellite",
   },

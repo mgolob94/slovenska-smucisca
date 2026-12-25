@@ -3,14 +3,15 @@ import index from "./resorts.json";
 import type { Locale } from "./i18n";
 import type { Difficulty } from "./pistes";
 
-export type PisteInfo = { name: string | null; difficulty: Difficulty | null; length: number; top: number; bottom: number; lit: boolean };
+export type PisteInfo = { name: string | null; code: string | null; difficulty: Difficulty | null; length: number; top: number; bottom: number; lit: boolean };
 export type LiftInfo = {
   name: string | null; type: string; length: number; bottom: number; top: number;
   seats: number | null; capacity: number | null; year: number | null;
 };
 type Details = {
   municipality: string; range: string; website: string | null; lat: number; lon: number;
-  pistes: PisteInfo[]; lifts: LiftInfo[]; peaks: { name: string; altitude: number }[];
+  /** Proge za spust; difficultyKm in range_m veljata za vse vrisane odseke. */
+  pistes: PisteInfo[]; difficultyKm: [Difficulty | null, number][]; range_m: [bottom: number, top: number] | null; lifts: LiftInfo[]; peaks: { name: string; altitude: number }[];
 };
 export type Resort = { slug: string; name: string; pisteKm: number; lifts: number; topM: number; bottomM: number };
 export type ResortDetails = Resort & { details: Details };
@@ -24,8 +25,8 @@ const resorts: ResortDetails[] = index.map((r) => {
     name: r.n.replace(" (opuščeno)", ""),
     pisteKm: r.km,
     lifts: d.lifts.length,
-    topM: Math.max(...[...d.lifts, ...d.pistes].map((x) => x.top)),
-    bottomM: Math.min(...[...d.lifts, ...d.pistes].map((x) => x.bottom)),
+    topM: Math.max(...d.lifts.map((l) => l.top), d.range_m?.[1] ?? 0),
+    bottomM: Math.min(...d.lifts.map((l) => l.bottom), d.range_m?.[0] ?? Infinity),
     details: d,
   };
 });

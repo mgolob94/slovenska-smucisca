@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { LanguageLink } from "@/components/language-link";
-import { pisteColor, pisteName, type Piste } from "@/lib/pistes";
+import { pisteColor, pisteName, type Ride } from "@/lib/pistes";
 import { href, VIEWER, type Locale } from "@/lib/i18n";
 import type { Layers, ResortScene, RideStatus } from "@/lib/resort-scene";
 import type { Resort } from "@/lib/resorts";
@@ -24,7 +24,7 @@ export function ResortViewer({ locale, resort, options }: Props) {
   const scene = useRef<ResortScene | null>(null);
   const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
   const [attempt, setAttempt] = useState(0);
-  const [pistes, setPistes] = useState<Piste[]>([]);
+  const [pistes, setPistes] = useState<Ride[]>([]);
   const [ride, setRide] = useState<RideStatus | null>(null);
   const [layers, setLayers] = useState<Layers>({ satellite: false, trees: true, pistes: true });
 
@@ -39,7 +39,7 @@ export function ResortViewer({ locale, resort, options }: Props) {
         scene.current = current;
         const loaded = await current.load();
         if (!active) return;
-        setPistes([...loaded].sort((a, b) => b.l - a.l));
+        setPistes(loaded);
         setStatus("ready");
       } catch (error) {
         if (!active) return;
@@ -124,11 +124,11 @@ export function ResortViewer({ locale, resort, options }: Props) {
                 <li key={i} className="border-b border-[#e6ecf0]">
                   <button
                     type="button"
-                    onClick={() => scene.current?.startRide(piste, pisteName(piste, locale))}
+                    onClick={() => scene.current?.startRide(piste, pisteName(piste.n, piste.c, locale))}
                     className="flex min-h-11 w-full cursor-pointer items-center gap-2.5 px-1 text-left hover:bg-[#eef4f8]"
                   >
                     <span className="size-3.5 shrink-0 rounded-full" style={{ background: pisteColor(piste.d) }} />
-                    <span className="min-w-0">{pisteName(piste, locale)}</span>
+                    <span className="min-w-0">{pisteName(piste.n, piste.c, locale)}</span>
                     <span className="ml-auto shrink-0 text-sm text-[#4a5d6c]">{piste.l} m</span>
                   </button>
                 </li>

@@ -7,6 +7,8 @@ npm install
 npm run dev
 ```
 
+Objava: vsak push v `main` prek `.github/workflows/deploy.yml` objavi stran na https://smucisca.marcelgolob.com (Hetzner). Stari naslov na Vercelu preusmerja nanjo. Domena je v `lib/site.ts`.
+
 - `lib/resort-scene.ts`: 3D scena (teren, drevesa, proge, žičnice, spust)
 - `components/resort-viewer.tsx`: vmesnik
 - `public/data/<slug>.*`: podatki; `.png` ima v R in G 16-bitno višino, v B delež gozda

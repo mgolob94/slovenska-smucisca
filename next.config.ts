@@ -1,8 +1,20 @@
 import type { NextConfig } from "next";
+import { SITE_URL } from "./lib/site";
 
 const config: NextConfig = {
   // Dva korenska layouta (sl, en) potrebujeta skupno stran 404.
   experimental: { globalNotFound: true },
+  // Stran gostuje na Hetznerju; stari naslov na Vercelu vodi nanjo.
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "slovenska-smucisca.vercel.app" }],
+        destination: `${SITE_URL}/:path*`,
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

@@ -1,11 +1,9 @@
-import { VIEWER, type Locale } from "./i18n";
-
 export type Difficulty = "novice" | "easy" | "intermediate" | "advanced" | "expert" | "freeride";
 export type Vec3 = [x: number, y: number, z: number];
 /** Odsek, kot je vrisan v OpenStreetMap; opuščeni so izločeni. */
 export type Piste = { d: Difficulty | null; p: Vec3[] };
-/** Proga za spust: združeni odseki. Neimenovana ima namesto imena črko `c`, enako na seznamu in zemljevidu. */
-export type Ride = Piste & { n: string | null; c?: string; l: number };
+/** Proga za spust: poimenovana in preverjena po uradnem seznamu smučišča, odseki so združeni. */
+export type Ride = Piste & { n: string; l: number };
 
 /** Vsebina public/data/<slug>.json. Metri; x = vzhod, y = nadmorska višina, z = jug. */
 export type ResortData = {
@@ -31,4 +29,3 @@ const COLORS: Record<Difficulty, string> = {
 };
 
 export const pisteColor = (d: Piste["d"]) => (d ? COLORS[d] : undefined) ?? "#7a3fa0";
-export const pisteName = (name: string | null, code: string | null | undefined, locale: Locale) => name ?? `${VIEWER[locale].unnamed} ${code}`;

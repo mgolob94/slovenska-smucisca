@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ResortIntro } from "@/components/resort-intro";
 import { difficultyName, fmt as format, href, liftType, type Locale } from "@/lib/i18n";
-import { pisteColor, pisteName, type Difficulty } from "@/lib/pistes";
+import { pisteColor, type Difficulty } from "@/lib/pistes";
 import { distanceKm, nearby, type ResortDetails } from "@/lib/resorts";
 
 const TEXT = {
@@ -73,7 +73,7 @@ export function ResortDetailsSection({ locale, resort }: { locale: Locale; resor
                 </li>
               ))}
             </ul>
-            <div className="mt-6 max-h-[32rem] overflow-auto">
+            {d.pistes.length > 0 && <div className="mt-6 max-h-[32rem] overflow-auto">
               <table className="w-full min-w-[32rem] border-collapse">
                 <caption className="sr-only">{t.pistesCaption(name)}</caption>
                 <thead className="sticky top-0 bg-white text-sm text-[#4a5d6c]">
@@ -82,7 +82,7 @@ export function ResortDetailsSection({ locale, resort }: { locale: Locale; resor
                 <tbody>
                   {d.pistes.map((p, i) => (
                     <tr key={i} className="border-t border-[#e6ecf0]">
-                      <th scope="row" className={`${cell} font-semibold`}>{pisteName(p.name, p.code, locale)}{p.lit && <span className="font-normal"> ({t.lit})</span>}</th>
+                      <th scope="row" className={`${cell} font-semibold`}>{p.name}{p.lit && <span className="font-normal"> ({t.lit})</span>}</th>
                       <td className={cell}><span className="mr-2 inline-block size-3 rounded-full" style={{ background: pisteColor(p.difficulty) }} />{label(p.difficulty)}</td>
                       <td className={num}>{fmt(p.length)} m</td>
                       <td className={num}>{fmt(p.top - p.bottom)} m</td>
@@ -91,7 +91,7 @@ export function ResortDetailsSection({ locale, resort }: { locale: Locale; resor
                   ))}
                 </tbody>
               </table>
-            </div>
+            </div>}
           </section>
         )}
 
@@ -155,14 +155,14 @@ export function ResortDetailsSection({ locale, resort }: { locale: Locale; resor
           <p className="mt-3">
             {locale === "en" ? (
               <>
-                The terrain was measured with lidar. Pistes and lifts come from OpenStreetMap, so lengths and counts can differ from official figures. This
-                page does not show opening status, snow conditions or ski pass prices.
+                The terrain was measured with lidar. Pistes and lifts come from OpenStreetMap, so lengths and counts can differ from official figures. Opening
+                status comes from Snežni telefon. This page does not show snow conditions or ski pass prices.
                 {d.website && <> For those, see the <a className="underline" href={d.website}>official {name} website</a>.</>}
               </>
             ) : (
               <>
                 Relief je izmerjen z lidarjem, proge in naprave pa so iz odprtega zemljevida OpenStreetMap, zato se lahko dolžine in število razlikujejo od
-                uradnih. Stran ne prikazuje trenutnega obratovanja, snežnih razmer ali cen vozovnic.
+                uradnih. Podatek o obratovanju je s Snežnega telefona. Stran ne prikazuje snežnih razmer ali cen vozovnic.
                 {d.website && <> Te najdeš na <a className="underline" href={d.website}>uradni strani smučišča {name}</a>.</>}
               </>
             )}

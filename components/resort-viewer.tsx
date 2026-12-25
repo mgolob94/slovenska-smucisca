@@ -4,8 +4,9 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { OperationStatus } from "@/components/operation-status";
 import { LanguageLink } from "@/components/language-link";
-import { pisteColor, pisteName, type Ride } from "@/lib/pistes";
+import { pisteColor, type Ride } from "@/lib/pistes";
 import { href, VIEWER, type Locale } from "@/lib/i18n";
 import type { Layers, ResortScene, RideStatus } from "@/lib/resort-scene";
 import type { Resort } from "@/lib/resorts";
@@ -82,7 +83,7 @@ export function ResortViewer({ locale, resort, options }: Props) {
       />
 
       <section
-        className={`absolute left-3 top-3 flex max-h-[58%] w-[min(320px,calc(100%-24px))] flex-col gap-2.5 rounded-md bg-white px-4 py-3 min-[621px]:flex min-[621px]:max-h-[calc(100%-56px)] ${ride ? "max-[620px]:hidden" : ""}`}
+        className={`absolute left-3 top-3 flex max-h-[58%] w-[min(320px,calc(100%-24px))] flex-col gap-2.5 overflow-y-auto rounded-md bg-white px-4 py-3 min-[621px]:flex min-[621px]:max-h-[calc(100%-56px)] ${ride ? "max-[620px]:hidden" : ""}`}
       >
         <div>
           <div className="flex justify-between gap-3 text-sm">
@@ -103,6 +104,7 @@ export function ResortViewer({ locale, resort, options }: Props) {
         <p>
           {resort.bottomM} {t.to} {resort.topM} m, {resort.pisteKm.toLocaleString(locale === "en" ? "en-GB" : "sl-SI")} {t.mapped}, {t.lifts}: {resort.lifts}
         </p>
+        <OperationStatus locale={locale} slug={resort.slug} detailed />
         <div className="flex flex-wrap gap-1.5">
           {LAYERS.map((key) => (
             <button
@@ -119,16 +121,16 @@ export function ResortViewer({ locale, resort, options }: Props) {
         {status === "ready" && (
           <>
             <p>{pistes.length ? t.pick : t.none}</p>
-            <ul className="overflow-auto border-t border-[#d5dee5]">
+            <ul className="min-h-36 overflow-auto border-t border-[#d5dee5]">
               {pistes.map((piste, i) => (
                 <li key={i} className="border-b border-[#e6ecf0]">
                   <button
                     type="button"
-                    onClick={() => scene.current?.startRide(piste, pisteName(piste.n, piste.c, locale))}
+                    onClick={() => scene.current?.startRide(piste)}
                     className="flex min-h-11 w-full cursor-pointer items-center gap-2.5 px-1 text-left hover:bg-[#eef4f8]"
                   >
                     <span className="size-3.5 shrink-0 rounded-full" style={{ background: pisteColor(piste.d) }} />
-                    <span className="min-w-0">{pisteName(piste.n, piste.c, locale)}</span>
+                    <span className="min-w-0">{piste.n}</span>
                     <span className="ml-auto shrink-0 text-sm text-[#4a5d6c]">{piste.l} m</span>
                   </button>
                 </li>

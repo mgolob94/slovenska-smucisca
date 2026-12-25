@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Hero } from "@/components/hero";
 import { JsonLd } from "@/components/json-ld";
+import { OperationStatus } from "@/components/operation-status";
 import { SiteFooter } from "@/components/site-footer";
 import { fmt, href, liftCount, type Locale } from "@/lib/i18n";
 import { getResorts, type ResortDetails } from "@/lib/resorts";
@@ -42,6 +43,7 @@ export function HomePage({ locale }: { locale: Locale }) {
                       {r.bottomM}–{r.topM} m, {liftCount(locale, r.lifts)}
                       {r.pisteKm ? `, ${fmt(locale, r.pisteKm)} km ${en ? "of mapped pistes" : "vrisanih prog"}` : ""}
                     </p>
+                    <OperationStatus locale={locale} slug={r.slug} />
                   </Link>
                 </li>
               ))}
@@ -79,8 +81,8 @@ export function HomePage({ locale }: { locale: Locale }) {
             <h2 className="mt-10 font-display text-3xl">{en ? "How the 3D map is made" : "Kako nastane 3D zemljevid"}</h2>
             <p className="mt-4 max-w-prose">
               {en
-                ? "The terrain comes from Slovenia's national lidar survey. Pistes, difficulty and lifts come from OpenStreetMap, so lengths can differ from the resorts' official figures. Kanin includes Sella Nevea on the Italian side. This site does not show live opening status or snow conditions."
-                : "Relief temelji na državnem lidarskem snemanju površja. Proge, težavnost in žičnice so iz odprtega zemljevida OpenStreetMap, zato se lahko kilometri razlikujejo od uradnih podatkov smučišč. Kanin vključuje tudi italijansko Sello Neveo. Podatkov o trenutnem obratovanju in snegu tu ni."}
+                ? "The terrain comes from Slovenia's national lidar survey. Pistes, difficulty and lifts come from OpenStreetMap, so lengths can differ from the resorts' official figures. Kanin includes Sella Nevea on the Italian side. Today's opening status comes from Snežni telefon and is refreshed every half hour."
+                : "Relief temelji na državnem lidarskem snemanju površja. Proge, težavnost in žičnice so iz odprtega zemljevida OpenStreetMap, zato se lahko kilometri razlikujejo od uradnih podatkov smučišč. Kanin vključuje tudi italijansko Sello Neveo. Današnje obratovanje je s Snežnega telefona in se osvežuje na pol ure."}
             </p>
           </div>
         </section>

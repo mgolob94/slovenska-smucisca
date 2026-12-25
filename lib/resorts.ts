@@ -3,7 +3,7 @@ import index from "./resorts.json";
 import type { Locale } from "./i18n";
 import type { Difficulty } from "./pistes";
 
-export type PisteInfo = { name: string | null; code: string | null; difficulty: Difficulty | null; length: number; top: number; bottom: number; lit: boolean };
+export type PisteInfo = { name: string; difficulty: Difficulty | null; length: number; top: number; bottom: number; lit: boolean };
 export type LiftInfo = {
   name: string | null; type: string; length: number; bottom: number; top: number;
   seats: number | null; capacity: number | null; year: number | null;

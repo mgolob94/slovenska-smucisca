@@ -111,6 +111,15 @@
     "lit": false
    },
    {
+    "name": "Velika dolina",
+    "number": null,
+    "difficulty": "easy",
+    "length": 1337,
+    "top": 1113,
+    "bottom": 852,
+    "lit": false
+   },
+   {
     "name": "Poligon FIS",
     "number": null,
     "difficulty": "advanced",
@@ -165,6 +174,15 @@
     "lit": true
    },
    {
+    "name": "Velika Mojca",
+    "number": null,
+    "difficulty": "easy",
+    "length": 478,
+    "top": 882,
+    "bottom": 810,
+    "lit": true
+   },
+   {
     "name": null,
     "number": 1,
     "difficulty": "intermediate",
@@ -176,15 +194,6 @@
    {
     "name": null,
     "number": 2,
-    "difficulty": "easy",
-    "length": 1337,
-    "top": 1113,
-    "bottom": 852,
-    "lit": false
-   },
-   {
-    "name": null,
-    "number": 3,
     "difficulty": "intermediate",
     "length": 1101,
     "top": 1178,
@@ -193,7 +202,7 @@
    },
    {
     "name": null,
-    "number": 4,
+    "number": 3,
     "difficulty": "easy",
     "length": 1046,
     "top": 995,
@@ -202,34 +211,16 @@
    },
    {
     "name": null,
-    "number": 5,
+    "number": 4,
     "difficulty": "intermediate",
-    "length": 899,
-    "top": 1064,
-    "bottom": 836,
-    "lit": false
-   },
-   {
-    "name": null,
-    "number": 6,
-    "difficulty": "intermediate",
-    "length": 875,
-    "top": 1253,
+    "length": 1024,
+    "top": 1278,
     "bottom": 1057,
     "lit": false
    },
    {
     "name": null,
-    "number": 7,
-    "difficulty": "easy",
-    "length": 869,
-    "top": 904,
-    "bottom": 807,
-    "lit": true
-   },
-   {
-    "name": null,
-    "number": 8,
+    "number": 5,
     "difficulty": "intermediate",
     "length": 845,
     "top": 1030,
@@ -238,16 +229,7 @@
    },
    {
     "name": null,
-    "number": 9,
-    "difficulty": "intermediate",
-    "length": 669,
-    "top": 1278,
-    "bottom": 1037,
-    "lit": false
-   },
-   {
-    "name": null,
-    "number": 10,
+    "number": 6,
     "difficulty": "intermediate",
     "length": 661,
     "top": 940,
@@ -256,7 +238,7 @@
    },
    {
     "name": null,
-    "number": 11,
+    "number": 7,
     "difficulty": "advanced",
     "length": 640,
     "top": 1084,
@@ -265,7 +247,7 @@
    },
    {
     "name": null,
-    "number": 12,
+    "number": 8,
     "difficulty": "easy",
     "length": 576,
     "top": 917,
@@ -274,38 +256,11 @@
    },
    {
     "name": null,
-    "number": 13,
+    "number": 9,
     "difficulty": "easy",
-    "length": 570,
-    "top": 882,
-    "bottom": 812,
-    "lit": true
-   },
-   {
-    "name": null,
-    "number": 14,
-    "difficulty": "easy",
-    "length": 467,
-    "top": 865,
+    "length": 485,
+    "top": 870,
     "bottom": 820,
-    "lit": false
-   },
-   {
-    "name": null,
-    "number": 15,
-    "difficulty": "intermediate",
-    "length": 371,
-    "top": 1219,
-    "bottom": 1107,
-    "lit": false
-   },
-   {
-    "name": null,
-    "number": 16,
-    "difficulty": "intermediate",
-    "length": 347,
-    "top": 1034,
-    "bottom": 972,
     "lit": false
    }
   ],
@@ -1639,15 +1594,24 @@
    {
     "name": null,
     "number": 4,
-    "difficulty": "intermediate",
-    "length": 795,
-    "top": 1567,
-    "bottom": 1364,
+    "difficulty": "easy",
+    "length": 725,
+    "top": 1566,
+    "bottom": 1420,
     "lit": false
    },
    {
     "name": null,
     "number": 5,
+    "difficulty": "easy",
+    "length": 722,
+    "top": 1567,
+    "bottom": 1442,
+    "lit": false
+   },
+   {
+    "name": null,
+    "number": 6,
     "difficulty": "advanced",
     "length": 672,
     "top": 1572,
@@ -1656,56 +1620,20 @@
    },
    {
     "name": null,
-    "number": 6,
-    "difficulty": "intermediate",
-    "length": 624,
-    "top": 1511,
-    "bottom": 1402,
-    "lit": false
-   },
-   {
-    "name": null,
     "number": 7,
-    "difficulty": "easy",
-    "length": 608,
-    "top": 1549,
-    "bottom": 1442,
+    "difficulty": "intermediate",
+    "length": 580,
+    "top": 1573,
+    "bottom": 1402,
     "lit": false
    },
    {
     "name": null,
     "number": 8,
     "difficulty": "intermediate",
-    "length": 470,
-    "top": 1573,
-    "bottom": 1421,
-    "lit": false
-   },
-   {
-    "name": null,
-    "number": 9,
-    "difficulty": "easy",
-    "length": 452,
-    "top": 1566,
-    "bottom": 1466,
-    "lit": false
-   },
-   {
-    "name": null,
-    "number": 10,
-    "difficulty": "intermediate",
-    "length": 422,
-    "top": 1557,
+    "length": 476,
+    "top": 1555,
     "bottom": 1423,
-    "lit": false
-   },
-   {
-    "name": null,
-    "number": 11,
-    "difficulty": "easy",
-    "length": 374,
-    "top": 1543,
-    "bottom": 1482,
     "lit": false
    }
   ],
@@ -1950,33 +1878,6 @@
     "length": 1771,
     "top": 1748,
     "bottom": 1372,
-    "lit": false
-   },
-   {
-    "name": null,
-    "number": 3,
-    "difficulty": "intermediate",
-    "length": 695,
-    "top": 1666,
-    "bottom": 1555,
-    "lit": false
-   },
-   {
-    "name": null,
-    "number": 4,
-    "difficulty": "easy",
-    "length": 390,
-    "top": 1724,
-    "bottom": 1680,
-    "lit": false
-   },
-   {
-    "name": null,
-    "number": 5,
-    "difficulty": null,
-    "length": 336,
-    "top": 1460,
-    "bottom": 1382,
     "lit": false
    }
   ],
@@ -2571,15 +2472,6 @@
     "top": 1183,
     "bottom": 884,
     "lit": false
-   },
-   {
-    "name": null,
-    "number": 5,
-    "difficulty": "intermediate",
-    "length": 398,
-    "top": 707,
-    "bottom": 593,
-    "lit": true
    }
   ],
   "lifts": [
@@ -2673,8 +2565,8 @@
   "lon": 14.636263,
   "pistes": [
    {
-    "name": null,
-    "number": 1,
+    "name": "Šimnovec",
+    "number": null,
     "difficulty": "intermediate",
     "length": 1700,
     "top": 1664,
@@ -2682,8 +2574,8 @@
     "lit": false
    },
    {
-    "name": null,
-    "number": 2,
+    "name": "Zeleni rob",
+    "number": null,
     "difficulty": "advanced",
     "length": 784,
     "top": 1619,
@@ -2785,26 +2677,26 @@
     "name": null,
     "number": 1,
     "difficulty": "intermediate",
-    "length": 2283,
+    "length": 1566,
     "top": 965,
-    "bottom": 436,
-    "lit": false
-   },
-   {
-    "name": null,
-    "number": 2,
-    "difficulty": "easy",
-    "length": 1230,
-    "top": 948,
     "bottom": 679,
     "lit": false
    },
    {
     "name": null,
-    "number": 3,
+    "number": 2,
     "difficulty": "intermediate",
-    "length": 1160,
-    "top": 941,
+    "length": 1273,
+    "top": 800,
+    "bottom": 436,
+    "lit": false
+   },
+   {
+    "name": null,
+    "number": 3,
+    "difficulty": "easy",
+    "length": 1230,
+    "top": 948,
     "bottom": 679,
     "lit": false
    },
@@ -3054,8 +2946,8 @@
     "name": null,
     "number": 3,
     "difficulty": "easy",
-    "length": 2588,
-    "top": 1133,
+    "length": 2116,
+    "top": 1144,
     "bottom": 962,
     "lit": false
    },
@@ -3072,17 +2964,17 @@
     "name": null,
     "number": 5,
     "difficulty": "easy",
-    "length": 1714,
-    "top": 1144,
-    "bottom": 940,
+    "length": 1175,
+    "top": 1133,
+    "bottom": 1066,
     "lit": false
    },
    {
     "name": null,
     "number": 6,
     "difficulty": "intermediate",
-    "length": 1069,
-    "top": 579,
+    "length": 1055,
+    "top": 570,
     "bottom": 323,
     "lit": false
    },
@@ -3099,54 +2991,9 @@
     "name": null,
     "number": 8,
     "difficulty": "easy",
-    "length": 650,
-    "top": 1094,
-    "bottom": 1026,
-    "lit": false
-   },
-   {
-    "name": null,
-    "number": 9,
-    "difficulty": "easy",
-    "length": 531,
-    "top": 570,
-    "bottom": 526,
-    "lit": false
-   },
-   {
-    "name": null,
-    "number": 10,
-    "difficulty": "easy",
     "length": 431,
     "top": 1317,
     "bottom": 1257,
-    "lit": false
-   },
-   {
-    "name": null,
-    "number": 11,
-    "difficulty": "easy",
-    "length": 430,
-    "top": 916,
-    "bottom": 849,
-    "lit": false
-   },
-   {
-    "name": null,
-    "number": 12,
-    "difficulty": "intermediate",
-    "length": 426,
-    "top": 1245,
-    "bottom": 1174,
-    "lit": false
-   },
-   {
-    "name": null,
-    "number": 13,
-    "difficulty": "easy",
-    "length": 331,
-    "top": 1081,
-    "bottom": 1022,
     "lit": false
    }
   ],
@@ -3377,9 +3224,9 @@
     "name": null,
     "number": 1,
     "difficulty": "intermediate",
-    "length": 1117,
+    "length": 859,
     "top": 1525,
-    "bottom": 1319,
+    "bottom": 1337,
     "lit": false
    },
    {
@@ -3395,36 +3242,27 @@
     "name": null,
     "number": 3,
     "difficulty": "intermediate",
-    "length": 725,
+    "length": 743,
     "top": 1525,
-    "bottom": 1337,
+    "bottom": 1340,
     "lit": false
    },
    {
     "name": null,
     "number": 4,
     "difficulty": "intermediate",
-    "length": 640,
-    "top": 1526,
-    "bottom": 1341,
+    "length": 673,
+    "top": 1525,
+    "bottom": 1339,
     "lit": false
    },
    {
     "name": null,
     "number": 5,
     "difficulty": "intermediate",
-    "length": 564,
-    "top": 1474,
-    "bottom": 1340,
-    "lit": false
-   },
-   {
-    "name": null,
-    "number": 6,
-    "difficulty": "intermediate",
-    "length": 383,
-    "top": 1522,
-    "bottom": 1405,
+    "length": 640,
+    "top": 1526,
+    "bottom": 1341,
     "lit": false
    }
   ],
